@@ -1,4 +1,4 @@
 Welcome to the HouseholdManager---Group5 wiki!
 * [Krav](Krav)
-* Brukertester/modeller
-* System
+* [Brukertester/modeller](Brukertester/modeller)
+* [System](System)
