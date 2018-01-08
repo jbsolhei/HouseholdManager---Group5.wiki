@@ -7,3 +7,5 @@
 * [Installasjon](Installasjon)
 * [CI og testing](CI-og-testing)
 * [Sikkerhet](Sikkerhet)
+
+### [<<](Home)
