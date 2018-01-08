@@ -1,9 +1,9 @@
-* Arkitektur
-* Prosjektstruktur
-* Klassediagram
-* Server-tjenester
-* Databasemodell
-* Kildekode
-* Installasjon
-* CI og testing
-* Sikkerhet
+* [Arkitektur](Arkitektur)
+* [Prosjektstruktur](Prosjektstruktur)
+* [Klassediagram](Klassediagram)
+* [Servetjenester](servertjenester)
+* [Databasemodell](databasemodell)
+* [Kildekode](Kildekode)
+* [Installasjon](Installasjon)
+* [CI og testing](CI-og-testing)
+* [Sikkerhet](Sikkerhet)
