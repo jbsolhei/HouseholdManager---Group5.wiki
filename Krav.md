@@ -1,2 +1,2 @@
-* User Stories Oversikt
-* Domenemodell
+* [User Stories Oversikt](User-stories)
+* [Domenemodell](domenemodell)
