@@ -16,10 +16,10 @@ PATH|DATA|Beskrivelse|Autorisering
 PATH|RETURNS|Beskrivelse|Autorisering
 ---|---|---|---
 /user/{id}|JSON User-objekt|Henter en bruker fra en bruker-id|Session med gjeldende brukeren
-/user/{id}/hh|JSON Household-objekter|Henter alle households en bruker er medlem av|Session med gjeldende brukeren
+/user/{id}/hh|JSON[] Household-objekter|Henter alle households en bruker er medlem av|Session med gjeldende brukeren
 /user/checksession|Response|Sjekker gyldig session|Gyldig session
-/user/{id}/debt|JSON Debt-objekter|Henter en brukers gjeld til andre brukere|Session med gjeldende brukeren
-/user/{id}/income|JSON Debt-onjekter|Henter andres brukeres gjeld til en bruker|Session med gjeldende brukeren
+/user/{id}/debt|JSON[] Debt-objekter|Henter en brukers gjeld til andre brukere|Session med gjeldende brukeren
+/user/{id}/income|JSON[] Debt-onjekter|Henter andres brukeres gjeld til en bruker|Session med gjeldende brukeren
 
 ### PUT
 PATH|DATA|Beskrivelse|Autorisering
