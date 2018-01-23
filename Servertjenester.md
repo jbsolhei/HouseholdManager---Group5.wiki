@@ -7,13 +7,13 @@ User-service
 ----
 ### POST
 /user, JSON User-objekt, brukes for å legge til nye brukere i systemet. Ingen autorisering.<br>
-/user/login, JSON User-objekt, brukes for å logge inn. Ingen autorisering.
-/user/pwreset, Plain text e-post, brukes for å tilbakestille passord. Ingen autorisering.
+/user/login, JSON User-objekt, brukes for å logge inn. Ingen autorisering.<br>
+/user/pwreset, Plain text e-post, brukes for å tilbakestille passord. Ingen autorisering.<br>
 
 ----
 ### GET
-/user/{id}, JSON User-objekt, henter en bruker fra en bruker-id. Krever session med den brukeren.
-/user/{id}/hh, JSON Household-objekter, henter all households en bruker er medlem av. Krever session med den brukeren.
+/user/{id}, JSON User-objekt, henter en bruker fra en bruker-id. Krever session med den brukeren.<br>
+/user/{id}/hh, JSON Household-objekter, henter all households en bruker er medlem av. Krever session med den brukeren.<br>
 
 ----
 ### [<<](System)
