@@ -7,7 +7,7 @@ User-service
 ----
 ### POST
 /user, JSON User-objekt, brukes for å legge til nye brukere i systemet. Ingen autorisering.<br>
-/user/login, JSON User-objekt, brukes for å logge inn. Ingen autorisering.<br>
+/user/login|JSON User-objekt|brukes for å logge inn|Ingen autorisering.<br>
 /user/pwreset, Plain text e-post, brukes for å tilbakestille passord. Ingen autorisering.<br>
 
 ----
@@ -15,10 +15,10 @@ User-service
 PATH|RETURNS|Beskrivelse|Autorisering
 ---|---|---|---
 /user/{id}|JSON User-objekt|henter en bruker fra en bruker-id|Krever session med den brukeren
-/user/{id}/hh, JSON Household-objekter, henter all households en bruker er medlem av. Krever session med den brukeren.<br>
-/user/checksession, Response, sjekker gyldig session. Krever gyldig session.<br>
-/user/{id}/debt, JSON Debt-objekter, henter en brukers gjeld til andre brukere. Krever session med den brukeren.<br>
-/user/{id}/income, JSON Debt-onjekter, henter andres brukeres gjeld til en bruker.<br>
+/user/{id}/hh|JSON Household-objekter|henter alle households en bruker er medlem av|Krever session med den brukeren
+/user/checksession|Response|sjekker gyldig session|Krever gyldig session
+/user/{id}/debt|JSON Debt-objekter|henter en brukers gjeld til andre brukere|Krever session med den brukeren
+/user/{id}/income|JSON Debt-onjekter|henter andres brukeres gjeld til en bruker|Krever session med den brukeren
 
 ----
 ### PUT
