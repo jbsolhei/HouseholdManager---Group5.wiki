@@ -3,7 +3,7 @@ Prosjektet benytter en RESTful løsning som gjør det mulig å hente og endre re
 
 I vårt system er det to hovedressurser /user og /household.
 ## User
-# POST
+### POST
 /user, JSON User-objekt, brukes for å legge til nye brukere i systemet. Ingen autorisering.
 
 
