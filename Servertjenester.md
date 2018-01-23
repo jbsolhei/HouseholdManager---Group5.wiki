@@ -12,7 +12,6 @@ PATH|DATA|Beskrivelse|Autorisering
 /user/login|JSON User-objekt|brukes for å logge inn|Ingen autorisering
 /user/pwreset|Plain text e-post|brukes for å tilbakestille passord|Ingen autorisering
 
-----
 ### GET
 PATH|RETURNS|Beskrivelse|Autorisering
 ---|---|---|---
@@ -22,7 +21,6 @@ PATH|RETURNS|Beskrivelse|Autorisering
 /user/{id}/debt|JSON Debt-objekter|henter en brukers gjeld til andre brukere|Krever session med den brukeren
 /user/{id}/income|JSON Debt-onjekter|henter andres brukeres gjeld til en bruker|Krever session med den brukeren
 
-----
 ### PUT
 
 ### [<<](System)
