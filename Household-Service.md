@@ -14,8 +14,12 @@ PATH|RESPONSE|Beskrivelse|Autorisering
 /household/{id}/admins|JSON[] User-objekter|Henter alle admins i en household|Household medlem
 /household/{id}/users|JSON[] User-objekter|Henter alle medlemmer av en household|Household medlem
 
-
-
 ## PUT
+PATH|DATA|Beskrivelse|Autorisering
+---|---|---|---
+/household/{id}|JSON Household-objekt|Endre household info|Household admin
+/household/{id}/admin|JSON User-objekt|Gjør eksisterende medlem admin|Household admin
 
 ## DELETE
+PATH|RESPONSE|Beskrivelse|Autorisering
+---|---|---|---
