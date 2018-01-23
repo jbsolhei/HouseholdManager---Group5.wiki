@@ -2,6 +2,7 @@
 Prosjektet benytter en RESTful løsning som gjør det mulig å hente og endre ressurser via HTTP metoder som GET, POST og DELETE.
 
 I vårt system er det to hovedressurser /user og /household.
+
 User-service
 ---
 ### POST
