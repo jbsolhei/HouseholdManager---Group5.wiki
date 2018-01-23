@@ -16,3 +16,4 @@ PATH|RESPONSE|Beskrivelse|Autorisering
 ---|---|---|---
 /news/{msgId}|Respons|Sletter en melding|Household admin
 
+### [<<<](Servertjenester)
