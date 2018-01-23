@@ -3,6 +3,8 @@ Prosjektet benytter en RESTful løsning som gjør det mulig å hente og endre re
 
 I vårt system er det to hovedressurser /user og /household.
 
+[User-Service](User-service)
+
 User-service
 ----
 ### POST
