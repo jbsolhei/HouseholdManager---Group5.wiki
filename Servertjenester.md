@@ -4,7 +4,7 @@ Prosjektet benytter en RESTful løsning som gjør det mulig å hente og endre re
 I vårt system er det to hovedressurser /user og /household.
 
 User-service
----
+--
 ### POST
 /user, JSON User-objekt, brukes for å legge til nye brukere i systemet. Ingen autorisering.
 
@@ -12,7 +12,7 @@ User-service
 
 /user/pwreset, Plain text e-post, brukes for å tilbakestille passord. Ingen autorisering.
 
----
+--
 ### GET
 
 ---
