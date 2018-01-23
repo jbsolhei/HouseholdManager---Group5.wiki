@@ -14,6 +14,8 @@ User-service
 
 ----
 ### GET
+/user/{id}, JSON User-objekt, henter en bruker fra en bruker-id. Krever session med den brukeren.
+/user/{id}/hh, JSON Household-objekter, henter all households en bruker er medlem av. Krever session med den brukeren.
 
 ----
 ### [<<](System)
