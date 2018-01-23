@@ -8,19 +8,23 @@ User-service
 ### POST
 PATH|DATA|Beskrivelse|Autorisering
 ---|---|---|---
-/user|JSON User-objekt|brukes for å legge til nye brukere i systemet|Ingen autorisering
-/user/login|JSON User-objekt|brukes for å logge inn|Ingen autorisering
-/user/pwreset|Plain text e-post|brukes for å tilbakestille passord|Ingen autorisering
+/user|JSON User-objekt|Legge til nye brukere|Ingen
+/user/login|JSON User-objekt|Logge inn|Ingen
+/user/pwreset|Plain text e-post|Tilbakestille passord|Ingen
 
 ### GET
 PATH|RETURNS|Beskrivelse|Autorisering
 ---|---|---|---
-/user/{id}|JSON User-objekt|henter en bruker fra en bruker-id|Krever session med den brukeren
-/user/{id}/hh|JSON Household-objekter|henter alle households en bruker er medlem av|Krever session med den brukeren
-/user/checksession|Response|sjekker gyldig session|Krever gyldig session
-/user/{id}/debt|JSON Debt-objekter|henter en brukers gjeld til andre brukere|Krever session med den brukeren
-/user/{id}/income|JSON Debt-onjekter|henter andres brukeres gjeld til en bruker|Krever session med den brukeren
+/user/{id}|JSON User-objekt|Henter en bruker fra en bruker-id|Session med gjeldende brukeren
+/user/{id}/hh|JSON Household-objekter|Henter alle households en bruker er medlem av|Session med gjeldende brukeren
+/user/checksession|Response|Sjekker gyldig session|Gyldig session
+/user/{id}/debt|JSON Debt-objekter|Henter en brukers gjeld til andre brukere|Session med gjeldende brukeren
+/user/{id}/income|JSON Debt-onjekter|Henter andres brukeres gjeld til en bruker|Session med gjeldende brukeren
 
 ### PUT
+PATH|DATA|Beskrivelse|Autorisering
+---|---|---|---
+/user/{id}|JSON User-objekt|Opdatere brukerinfo|Session med gjeldende brukeren
+/user/{id}/password|JSON User-objekt|Opdatere passord|Session med gjeldende brukeren
 
 ### [<<](System)
