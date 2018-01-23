@@ -10,4 +10,7 @@ ole_work: [![Build Status](https://travis-ci.org/StamosUltra/HouseholdManager---
 
 Magnus-work: [![Build Status](https://travis-ci.org/StamosUltra/HouseholdManager---Group5.svg?branch=Magnus-work)](https://travis-ci.org/StamosUltra/HouseholdManager---Group5)
 
+Code coverage:
+https://codecov.io/gh/StamosUltra/HouseholdManager---Group5
+
 ### [<<](System)
