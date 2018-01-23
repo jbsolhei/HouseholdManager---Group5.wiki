@@ -23,3 +23,6 @@ PATH|DATA|Beskrivelse|Autorisering
 ## DELETE
 PATH|RESPONSE|Beskrivelse|Autorisering
 ---|---|---|---
+/household/{id}|Response|Slett household|Household admin
+/household/{id}/user|Response|Fjern innlogget bruker fra household|Household medlem
+/household/{id}/user/{userId}|Fjern bruker fra household|Household admin
