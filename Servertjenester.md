@@ -1,5 +1,6 @@
 # RESTful web service
-Prosjektet benytter en RESTful løsning som git tilgang til å hente og endre ressurser via HTTP metoder som GET, POST og DELETE.\n
+Prosjektet benytter en RESTful løsning som git tilgang til å hente og endre ressurser via HTTP metoder som GET, POST og DELETE.
+
 I vårt system er det to hovedressurser /user og /household.
 ### User
 
