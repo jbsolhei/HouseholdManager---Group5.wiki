@@ -9,6 +9,7 @@ I vårt system er det to hovedressurser /user og /household.
 /user/login, JSON User-objekt, brukes for å logge inn. Ingen autorisering.
 
 /user/pwreset, Plain text e-post, brukes for å tilbakestille passord. Ingen autorisering.
+
 ---
 ### GET
 
