@@ -25,4 +25,4 @@ PATH|RETURNS|Beskrivelse|Autorisering
 ---|---|---|---
 /user/{id}|Response|Sletter en bruker|Session med gjeldende bruker
 
-### [<<<]()
+### [<<<](Servertjenester)
