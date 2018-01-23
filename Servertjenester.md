@@ -5,5 +5,6 @@ I vårt system er det to hovedressurser /user og /household.
 
 [User-Service](User-service)<br>
 [Household-Service](Household-Service)<br>
+[News-Service](News-Service)<br>
 
 ### [<<](System)
