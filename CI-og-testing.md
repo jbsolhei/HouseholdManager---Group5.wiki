@@ -1,4 +1,5 @@
 master: [![Build Status](https://travis-ci.org/StamosUltra/HouseholdManager---Group5.svg?branch=master)](https://travis-ci.org/StamosUltra/HouseholdManager---Group5)
+
 Code coverage: ![Code Coverage](https://codecov.io/gh/StamosUltra/HouseholdManager---Group5/branch/master/graph/badge.svg)
 
 
