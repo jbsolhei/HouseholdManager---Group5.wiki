@@ -8,6 +8,7 @@ Glassfish|Java EE|Implementasjon av Java EE
 JBCrypt|Security|Hashing+salt av passord
 Tomcat|Servlet|Webserver
 MySql|Database|JDBC, MySql-connector for kommunikasjon med database
+c3p0|Database|Connection pooling
 Javax.Mail|Mail|Sender mail fra server
 Google|Mail|Kobling mot Gmail
 OAuth|Mail|Autentisering for Gmail
