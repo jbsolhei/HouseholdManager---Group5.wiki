@@ -1,0 +1,1 @@
+© TEAM 5: Camilla, Simen, Trym, Ole, Camilla, Magnus, Joakim
