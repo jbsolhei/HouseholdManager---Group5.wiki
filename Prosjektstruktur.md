@@ -19,12 +19,13 @@ Hamcrest|Testing|Hjelper Junit
 H2|Testing|Test-database for Junit
 Mockito|Testing|Lager mocks av klasser for testing
 
-### Frontend
+Frontend
+---
 API|Bruksområde|Beskrivelse
 ---|---|---
 JQuery|Javascript|Hjelpemetoder til javascript (Ajax, selectors, osv.)
 Bootstrap|Design|CSS og Javascript bibliotek for design og animasjon
 Chart.js|Graf|Javascript graf for statistikk
 
-
+# Structure
 ![Structure](https://lh4.googleusercontent.com/i__wXEFH7ODBhtJmonEEXcbL6WKcudiaVk14yVn6GQRjqQeBqWccnC2wtjiQnvCo4Fd4kQimvIHbP56tmvKO=w1920-h949)
