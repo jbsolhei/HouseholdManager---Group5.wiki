@@ -1,6 +1,6 @@
 Backend
 ---
-## Java
+### Java
 API|Bruksområde|Beskrivelse
 ---|---|---
 JAX-RS|REST|Brukes for å lage Rest-services
