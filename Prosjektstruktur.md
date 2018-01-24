@@ -5,6 +5,7 @@ API|Bruksområde|Beskrivelse
 ---|---|---
 Jersey|REST|Brukes for å lage Rest-services med JAX-RS
 Glassfish|Java EE|Implementasjon av Java EE
+JBCrypt|Hashing|Hashing+salt av passord
 Tomcat|Servlet|Webserver
 MySql|Database|JDBC, MySql-connector for kommunikasjon med database
 Javax.Mail|Mail|Sender mail fra server
