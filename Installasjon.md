@@ -8,10 +8,10 @@ Deretter gå til http://localhost:8080/ på din nettleser.
 Prosjektet bruker [Maven](https://maven.apache.org) til prosjekt styring.<br>
 For å raskt og enkelt installere og kjøre fra kildekoden installeres [Maven](https://maven.apache.org) og deretter kjøres
 
-Dette vil hente alle dependencies, klargjøre prosjektet og generere javadocs.<br>
+Hent alle dependencies, klargjør prosjektet og generer javadocs.<br>
 'mvn install'<br>
 
+Kjør prosjektet med tomcat serveren og host på [http://localhost:8080/hhapp](http://localhost:8080/hhapp)
 'mvn tomcat:run'<br>
-Kjører prosjektet med tomcat serveren og hoster det på [http://localhost:8080/hhapp](http://localhost:8080/hhapp)
 
 ### [<<](System)
