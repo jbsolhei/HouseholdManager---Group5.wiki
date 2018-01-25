@@ -4,7 +4,7 @@ Legg ved instruksjoner på hvordan en kjører testene.
 
 # Fra kildekode
 For å kjøre tester med kildekoden kan man bruke [Maven.](https://maven.apache.org/)<br>
-'mvn test'
+`mvn test`
 
 # Travis
 Vårt prosjekt benytter Travis for kontinuerlig integrasjon. Travis sørger for å kjøre tester og at alt kompilerer før en branch på GitHub merges til master. På denne måten har vi en ekstra sjekk, og vi kan raskt finne og fikse problemer før de havner i master. **Mer her pls.**
