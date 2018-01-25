@@ -1,3 +1,14 @@
+Beskriv kontinuerlig integrasjon-oppsettet prosjektet benytter. 
+Beskriv også generelt testene som er laget; hvilke typer tester som er med, hva som er eller ikke er testet, og testdekning. 
+Legg ved instruksjoner på hvordan en kjører testene. 
+
+# Travis
+Vårt prosjekt benytter Travis for kontinuerlig integrasjon. Travis sørger for å kjøre tester og at alt kompilerer før en branch på GitHub merges til master. På denne måten har vi en ekstra sjekk, og vi kan raskt finne og fikse problemer før de havner i master. **?**
+
+# Codecov
+**?**
+
+
 master: [![Build Status](https://travis-ci.org/StamosUltra/HouseholdManager---Group5.svg?branch=master)](https://travis-ci.org/StamosUltra/HouseholdManager---Group5)
 
 Code coverage: ![Code Coverage](https://codecov.io/gh/StamosUltra/HouseholdManager---Group5/branch/master/graph/badge.svg)
