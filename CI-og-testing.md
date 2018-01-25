@@ -6,7 +6,6 @@ Legg ved instruksjoner på hvordan en kjører testene.
 Vårt prosjekt benytter Travis for kontinuerlig integrasjon. Travis sørger for å kjøre tester og at alt kompilerer før en branch på GitHub merges til master. På denne måten har vi en ekstra sjekk, og vi kan raskt finne og fikse problemer før de havner i master. **Mer her pls.**
 
 Linker til Travis av våre branches:<br>
-
 Branch|Travis
 ---|---
 master|[![Build Status](https://travis-ci.org/StamosUltra/HouseholdManager---Group5.svg?branch=master)](https://travis-ci.org/StamosUltra/HouseholdManager---Group5)<br>
