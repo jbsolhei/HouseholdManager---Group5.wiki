@@ -9,8 +9,11 @@ Når en bruker logger inn matches deres passord med hashen i databasen, deretter
 # Backend og Java
 ### REST endepunkter
 Når en brukers nettleser (eller lignende) sender POST/GET/PUT/DELETE requests til REST-servicen, må det være med en bearer header med deres sessiontoken. Denne sjekkes mot aktive sessions i databasen, og deres bruker sjekkes for å begrense tilgang på data.
+### Javascript og HTML injection
+På REST kjøres all text som kommer inn gjennom en String Escaper som tar alle characters som kan påvirke frontend (f.eks <>), og konverterer dem til HTML referanser. Slik kan man fortsatt bruke disse, uten at de påvirker web-appen.
 ### SQL
-Alle våre SQL-kall bruker prepeared-statements, som gjør SQL-injection umulig.
+Alle våre SQL-kall bruker prepared-statements, som gjør SQL-injection umulig.
+### 
 
 
 ### [<<](System)
