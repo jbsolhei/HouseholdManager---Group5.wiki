@@ -7,7 +7,7 @@ Vårt prosjekt benytter Travis for kontinuerlig integrasjon. Travis sørger for 
 
 Linker til Travis av våre branches:<br>
 
-Branch|Link
+Branch|Travis
 ---|---
 master|[![Build Status](https://travis-ci.org/StamosUltra/HouseholdManager---Group5.svg?branch=master)](https://travis-ci.org/StamosUltra/HouseholdManager---Group5)<br>
 Joakim-branch|[![Build Status](https://travis-ci.org/StamosUltra/HouseholdManager---Group5.svg?branch=Joakim-Branch)](https://travis-ci.org/StamosUltra/HouseholdManager---Group5)<br>
