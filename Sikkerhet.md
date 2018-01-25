@@ -12,8 +12,9 @@ Når en brukers nettleser (eller lignende) sender POST/GET/PUT/DELETE requests t
 ### Javascript og HTML injection
 På REST kjøres all text som kommer inn gjennom en String Escaper som tar alle characters som kan påvirke frontend (f.eks <>), og konverterer dem til HTML referanser. Slik kan man fortsatt bruke disse, uten at de påvirker web-appen.
 ### SQL
-Alle våre SQL-kall bruker prepared-statements, som gjør SQL-injection umulig.
-### 
+Alle våre SQL-kall bruker prepared-statements, som gjør SQL-injection umulig ved å sørge for at kun den informasjonen som skal inn i en statement blir med i en statement.
 
+# Frontend og Javascript
+### SNICKERS OG TWIST
 
 ### [<<](System)
