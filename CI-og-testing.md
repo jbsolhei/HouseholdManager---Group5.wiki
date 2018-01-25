@@ -5,6 +5,18 @@ Legg ved instruksjoner på hvordan en kjører testene.
 # Travis
 Vårt prosjekt benytter Travis for kontinuerlig integrasjon. Travis sørger for å kjøre tester og at alt kompilerer før en branch på GitHub merges til master. På denne måten har vi en ekstra sjekk, og vi kan raskt finne og fikse problemer før de havner i master. **?**
 
+Linker til Travis av våre branches:
+master: [![Build Status](https://travis-ci.org/StamosUltra/HouseholdManager---Group5.svg?branch=master)](https://travis-ci.org/StamosUltra/HouseholdManager---Group5)
+Joakim-branch: [![Build Status](https://travis-ci.org/StamosUltra/HouseholdManager---Group5.svg?branch=Joakim-Branch)](https://travis-ci.org/StamosUltra/HouseholdManager---Group5)
+
+CamillaBranch: [![Build Status](https://travis-ci.org/StamosUltra/HouseholdManager---Group5.svg?branch=CamillaBranch)](https://travis-ci.org/StamosUltra/HouseholdManager---Group5)
+
+potetBranch: [![Build Status](https://travis-ci.org/StamosUltra/HouseholdManager---Group5.svg?branch=potetBranch)](https://travis-ci.org/StamosUltra/HouseholdManager---Group5)
+
+ole_work: [![Build Status](https://travis-ci.org/StamosUltra/HouseholdManager---Group5.svg?branch=ole_work)](https://travis-ci.org/StamosUltra/HouseholdManager---Group5)
+
+Magnus-work: [![Build Status](https://travis-ci.org/StamosUltra/HouseholdManager---Group5.svg?branch=Magnus-work)](https://travis-ci.org/StamosUltra/HouseholdManager---Group5)
+
 # Codecov
 **?**
 
@@ -15,14 +27,6 @@ Code coverage: ![Code Coverage](https://codecov.io/gh/StamosUltra/HouseholdManag
 
 
 
-Joakim-branch: [![Build Status](https://travis-ci.org/StamosUltra/HouseholdManager---Group5.svg?branch=Joakim-Branch)](https://travis-ci.org/StamosUltra/HouseholdManager---Group5)
 
-CamillaBranch: [![Build Status](https://travis-ci.org/StamosUltra/HouseholdManager---Group5.svg?branch=CamillaBranch)](https://travis-ci.org/StamosUltra/HouseholdManager---Group5)
-
-potetBranch: [![Build Status](https://travis-ci.org/StamosUltra/HouseholdManager---Group5.svg?branch=potetBranch)](https://travis-ci.org/StamosUltra/HouseholdManager---Group5)
-
-ole_work: [![Build Status](https://travis-ci.org/StamosUltra/HouseholdManager---Group5.svg?branch=ole_work)](https://travis-ci.org/StamosUltra/HouseholdManager---Group5)
-
-Magnus-work: [![Build Status](https://travis-ci.org/StamosUltra/HouseholdManager---Group5.svg?branch=Magnus-work)](https://travis-ci.org/StamosUltra/HouseholdManager---Group5)
 
 ### [<<](System)
