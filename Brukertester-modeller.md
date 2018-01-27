@@ -68,9 +68,11 @@ Testteamet stiller med datamaskin og mobiltelefon for at brukerne skal få gjenn
 Brukerene testes en og en. Det beregnes 15 minutter per bruker til å gjennomføre den praktiske testen. Brukeren har ubegrenset tid til å fylle inn skjemaer.
 
 9. Spørsmål
-* Før:
-1. Alder
-2. Kjønn
+Før testen ble testpersonene bedt om å fyll ut et skjema med demografiske spørsmål:
+Alder, kjønn, deler du husstand med noen?, hvor mange?, studieretning, hvor ofte bruker du handlelister?, hvor ofte bruker du gjøremålslister?, hvor ofte legger du ut eller ber noen legge ut for deg?, hvilken nettleser foretrekker du?
+Under testen ble testpersonene bedt om å fortelle hva de så og hva de trodde det var. Testpersonene ble også oppmuntret til å komme med tilbakemeldinger underveis, om det var noe de ikke forstod, likt eller mislikte med designet.
+Etter testen ble testpersonen bedt om å fylle ut et skjema med oppsummerende spørsmål om produktet:
+Hva er helhetsinntrykket ditt, Hvordan var layouten?, Hvordan var det å navigere siden?, Noen funksjoner du savner?, Noen forstyrrende/unødvendige elementer på noen av sidene?, Er det noe som burde ha vært annerledes?, Andre kommentarer.
 
 ## Resultater
 # Generelt
