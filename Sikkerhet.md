@@ -15,6 +15,11 @@ På REST kjøres all text som kommer inn gjennom en String Escaper som tar alle 
 Alle våre SQL-kall bruker prepared-statements, som gjør SQL-injection umulig ved å sørge for at kun den informasjonen som skal inn i en statement blir med i en statement.
 
 # Frontend og Javascript
+### AjaxAuth 
+***Hva er ajaxAuth??*** 
+
+Når du skal skifte passordet til brukeren din så skjer dette i en og samme rest-kall slik at det ikke er mulig å droppe den delen som sjekker om det gamle passordet du oppgir er riktig. 
+
 ### SNICKERS OG TWIST
 
 ### [<<](System)
