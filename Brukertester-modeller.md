@@ -74,11 +74,65 @@ Alder, kjønn, deler du husstand med noen?, hvor mange?, studieretning, hvor oft
 * Etter testen ble testpersonen bedt om å fylle ut et skjema med oppsummerende spørsmål om produktet:
 Hva er helhetsinntrykket ditt, Hvordan var layouten?, Hvordan var det å navigere siden?, Noen funksjoner du savner?, Noen forstyrrende/unødvendige elementer på noen av sidene?, Er det noe som burde ha vært annerledes?, Andre kommentarer.
 
+### Testteamet
+Joakim Solheim
+
+### Etterarbeid
+Alle svar fra brukeren registreres og legges ved rapporten.
+Tilbakemeldinger som er gjennomgående søkes å implementeres umiddelbart og legges i backloggen. 
+Andre tilbakemeldinger gjennomgås i fellesskap sammen med produkteier for å bli enige om hvilke elementer som tas med, og hvilke som ikke blir det før neste iterasjon av produktet. 
+
 ## Resultater
-# Generelt
-Totalt deltok 20 personer på testene, hvor 4 av dem testet mobilversjonen, og de resterende 16 testet skrivebordsversjonen. Det var planlagt at 5 personer til skulle teste mobilversjonen, men det var ikke nok tid.
+### Generelt
+Totalt deltok 20 personer på testene, hvor 4 av dem testet mobilversjonen, og de resterende 16 testet skrivebordsversjonen. Det var planlagt at 5 personer til skulle teste mobilversjonen, men det var ikke nok tid til å gjennomføre dem.
+
 Det tokk omtrent 20 minutter for personen å gjennomføre brukertesten.
 
+Samtlige testpersoner var studenter ved AIT, IDI, NTNU, og alle med unntak av 1 studerte dataingeniør.
+Testpersonene var mellom 19 og 31 år, med en gjennomsnittsalder på 21,4
+Det var 4 kvinner og 21 menn som deltok i testingen.
+86 % av brukerene foretrekker å bruke nettleseren Google Chrome.
+I gjennomsnitt så oppgir testpersonene at de bruker gjøremålslister 1-2 ganger i uken
+I gjennomsnitt så oppgir testpersonene at de bruker handlelister 1-2 ganger eller mindre i uken
+I gjennomsnitt så oppgir testpersonene at de legger ut, eller ber andre om å legge ut for seg mindre enn 1-2 ganger i uken.
+
+7 av testpersonene syntes at helhetsinntrykket av produktet var meget bra, hvor 2 av dem var personer som testet mobilversjonen.
+13 av testpersonene syntes at helhetsinntrykket av produktet var bra, hvor 2 av dem var personer som testet mobilversjonen.
+Ingen personer satt igjen med en mindre bra eller dårlig helhetsinntrykk av produktet.
+
+9 av testpersonene syntes at layouten i produktet var meget bra, hvor 1 av dem var personer som testet mobilversjonen.
+10 av testpersonene syntes at layouten i produktet var bra, hvor 3 av dem var personer som testet mobilversjonen.
+1 av testpersonene syntes at layouten i produktet var mindre bra.
+Ingen personer satt igjen med et dårlig inntrykk av layouten til produktet.
+
+4 av testpersonene syntes at å navigere i produktet var meget bra.
+12 av testpersonene syntes at å navigere i produktet var bra, hvor 2 av dem var personer som testet mobilversjonen.
+4 av testpersonene syntes at å navigere i produktet var mindre bra, hvor 2 av dem var personer som testet mobilversjonen.
+Ingen personer syntes at det var dårlig å navigere produktet.
+
+### Gjennomgående tilbakemeldinger
+* Samtlige som testet mobilversjonen ønsket at hamburgermenyen skulle lukke seg når en knapp i menyen ble trykket på.
+* Samtlige som testet mobilversjonen sa at de hadde vansker med å tyde informasjonen på statistikk-siden. 
+* Samtlige som testet skrivebordsversjonen savnet å kunne trykke på enter for å logge inn, legge til varer i en handleliste, lage handleliste og registrere handleturer.
+* Samtlige som testet mobilversjonen syntes at det var vanskelig å lese nyheter på nyhetssiden. 
+* Samtlige som testet mobilversjonen savnet å bli videresendt til inputfeltet, for å registrere nye handlelsiter, handleturer og gjøremål.
+* Mange testere savnet tilbakemedling på at systemet jobbet mellom en knapp ble trykket på, og noe skjedde.
+* Mange av testere ønsket at modalen for å registrere en handletur lukket seg automatisk.
+* Mange av testerne syntes enkelte knapper var for usynlige og anonyme, som gjorde det vanskelig å identifisere dem som knapper. Spesielt reagerte mange av testerne på "Add Item"- knappen, da de syntes at den så mer ut som en merkelapp enn en knapp.
+* Mange av testerne syntes ikke det var intuitivt hvordan å lukke "Share"-boksen, og var usikre på om endringene hadde blitt lagret.
+* Mange av testerne syntes det var vanskelig å vite hvor i siden man var, og savnet "brødsmuler" eller tittel på hvilken siden man befant seg på, og hvordan man kom seg "Hjem".
+* Mange av testerne savnet at passordkravet ikke var forklart i passordfeltet når bruker registreres.
+* Mange av testerne ønsket en snarvei for å invitere en bruker til husholdningen sin.
+* Mange av testerne ønsket å vite hvilke felt i registreringen som var obligatoriske og hvilke som ikke var det.
+* Noen testere kommenterte på at modaler og registrerings-paneler manglet eller hadde utydelige lukkeknapper.
+* Noen testere ønsket større og mer fortellende knapper, slik at de vet hva de kan forvente når de trykker på den.
+* Noen testere ønsket tydeligere panel-tittler på dashbordet.
+* Noen av testerne syntes at det var for dårlig kontrast, og at fargene gjorde det vanskeligere å lese og få oversikt.
+* En av testerne syntes at hamburgermenyen burde være nede hele tiden.
+* En av testerne syntes at det skulle være flere snarveier fra dashbordet for å utføre de viktigste/vanligste funksjonaliteten
+* En av testerne syntes det var for mye informasjon til tider, spesielt på dashbordet.
+* En av testerne foreslo å ha et system for å rullere arbeidsoppgaver faste arbeidsoppgaver som vasking, slik at alle i husholdningen gjør like mye.
+* En av testerne ble forvirret over fargene på fanene i gjøremålssiden og 
 
 ## Diskusjon
 
