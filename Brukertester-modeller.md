@@ -110,7 +110,7 @@ Ingen personer satt igjen med et dårlig inntrykk av layouten til produktet.
 4 av testpersonene syntes at å navigere i produktet var mindre bra, hvor 2 av dem var personer som testet mobilversjonen.
 Ingen personer syntes at det var dårlig å navigere produktet.
 
-### Gjennomgående tilbakemeldinger
+### Tilbakemeldinger
 * Samtlige som testet mobilversjonen ønsket at hamburgermenyen skulle lukke seg når en knapp i menyen ble trykket på.
 * Samtlige som testet mobilversjonen sa at de hadde vansker med å tyde informasjonen på statistikk-siden. 
 * Samtlige som testet skrivebordsversjonen savnet å kunne trykke på enter for å logge inn, legge til varer i en handleliste, lage handleliste og registrere handleturer.
@@ -122,22 +122,64 @@ Ingen personer syntes at det var dårlig å navigere produktet.
 * Mange av testerne syntes ikke det var intuitivt hvordan å lukke "Share"-boksen, og var usikre på om endringene hadde blitt lagret.
 * Mange av testerne syntes det var vanskelig å vite hvor i siden man var, og savnet "brødsmuler" eller tittel på hvilken siden man befant seg på, og hvordan man kom seg "Hjem".
 * Mange av testerne savnet at passordkravet ikke var forklart i passordfeltet når bruker registreres.
-* Mange av testerne ønsket en snarvei for å invitere en bruker til husholdningen sin.
-* Mange av testerne ønsket å vite hvilke felt i registreringen som var obligatoriske og hvilke som ikke var det.
+* Mange av testerne ønsket å vite hvilke felt i registreringen som var obligatoriske og hvilke som ikke var det. Spessielt var det mange som lurte på om man måtte ha bilde eller ikke.
+* Mange av testerne forstod ikke hva "Date" under gjøremål betydde.
+* Mange av testerne på mobilversjon syntes det var irriterende med scroll-bars innad i paneler, som gjorde det vanskelig å scrolle på siden.
+* Mange av testerne på mobil syntes det var uoversiktlig at du automatisk ble navigert til et input felt, og at tastaturet kommer frem.
+* Mange av testerne syntes det var vanskelig å invitere andre til husholdningen, og ønsket seg en snarvei fra topp-menyen.
+* Mange av testerne savnet tilbakemelding for hva som er galt når et gjøremål ikke er riktig utfylt.
+* Mange av testerne savnet å ikke kunne velge profilbilde fra fil.
+* Mange av testerne forventet å komme til en ny side når de trykket på "log in", og at knappen burde være tilgjengelig eller hjelpe brukeren til å se input-feltene for epost og passord.
+* Mange av testerne likte ikke at man måtte ha kommentar for å legge til en handletur.
 * Noen testere kommenterte på at modaler og registrerings-paneler manglet eller hadde utydelige lukkeknapper.
 * Noen testere ønsket større og mer fortellende knapper, slik at de vet hva de kan forvente når de trykker på den.
 * Noen testere ønsket tydeligere panel-tittler på dashbordet.
 * Noen av testerne syntes at det var for dårlig kontrast, og at fargene gjorde det vanskeligere å lese og få oversikt.
+* Noen av testerne syntes at fra "mine gjøremål", så burde man selv være valgt som standard når nye gjøremål opprettes.
+* Noen av testerne forstod ikke hvordan å gjøre opp for seg, og foreslo å ha en knapp hvor det står: "gjør opp", for å gjøre opp.
+* Noen av testerne ønsket å kunne bytte husholdning fra husholdningsoversikten.
+* Noen av testerne synts at Household Manager ikonet i hamburgermenyen er forstyrrende og burde flyttes lengre ned.
+* Noen av testerne forstod ikke hva informasjonen i en handletur betydde, og savnet mer utfyllende beskrivelser.
 * En av testerne syntes at hamburgermenyen burde være nede hele tiden.
 * En av testerne syntes at det skulle være flere snarveier fra dashbordet for å utføre de viktigste/vanligste funksjonaliteten
 * En av testerne syntes det var for mye informasjon til tider, spesielt på dashbordet.
 * En av testerne foreslo å ha et system for å rullere arbeidsoppgaver faste arbeidsoppgaver som vasking, slik at alle i husholdningen gjør like mye.
 * En av testerne ble forvirret over fargene på fanene i gjøremålssiden og 
+* En av testerne ønsket å kunne endre språk på webapplikasjonen.
 
 ## Diskusjon
+Av personene som deltokk på brukertester så var 95% av personene innen målgruppen for produktet.
+Dette gjør at tilbakemeldingene vi har fått reflekterer godt tilbakemeldingene fra den aktuelle målgruppen. 
+
+Det var også en aldersforskjell på 12 år mellom eldste og yngste testperson, og både menn og kvinner var representert, som gir en akseptabel variasjon av testpersoner.
+
+Brukertestene våre viser også at majoriteten av brukerne bruker nettleseren Google Chrome, som bekrefter mistanken til gruppen vår om at majoriteten kommer til å oppleve produktet i Chrome.
+
+En svakhet av testene er mengden, det skulle gjerne vært flere som testet systemet vårt, for å luke ut hva som er enkeltpersoners mening og hva som er meningene til det store flertall.
+
+Det var hadde også vært fint å testet systemet på personer med varierende datamaskinferdigheter og funksjonsnedsettelser, for å avdekke hvor universielt utformet produktet vårt er.
+
+Det hadde også vært lurt å teste produktet i flere forskjellige nettlesere, for å forsikre seg om at nettsiden ser lik ut i alle nettlesere.
+
+Det var i grunn få 
 
 ## Konklusjon
+De aller fleste syntes at produktet har et bra eller meget bra layout, er bra å navigere i og at de sitter igjen med at bra eller meget bra helhetsinntrykk.
 
+Deltakeren av brukertestene har stort sett vært i den aktuelle målgruppen.
 
+Det skulle gjerne ha vært gjennomført flere tester, spesielt med personer som ikke er så datakyndige for å avdekke funksjonalitet som kanskje ikke er så åpenbare.
+
+Det er mange forstyrrende elementer i mobilversjonen, som at hamburgermenyen ikke forsvinner, vansker med å scrolle forbi paneler med scroll-bar i seg og mangel av redirecting til actuelle input-felt som må implementeres for å gi brukeren en god opplevelse av produktet på mobil.
+
+Det er mange som syntes det var vanskelig og brukte lang til på å invitere andre til husholdningen sin. Observasjoner tyder på at mange brukerne forventet at det fantes en snarvei fra dashbordet for å gjøre dette, og det burde derfor legges en snarvei der.
+
+Det var også svært uhensiktsmessig å se statistikk på mobilversjonen, da den fremstod som svært rotete, og den burde derfor vurderes å gjøre det utilgjengelig for mobilbrukere å se statistikk.
+
+Det var svært mange som savnet å kunne bruke Enter-knappen for å utføre funksjonalitet. Dette er noe som burde implementeres for å gi en god brukeropplevelse.
+
+Det ble observert at noen brukere ble utålmodige når de ikke fikk tilbakemelding at systemet jobbet, og de prøvde ofte å trykke på nytt. Det burde derfor gis klar tilbakemelding til brukeren når systemet jobber.
+
+Det var også mange brukere som syntes det var vanskelig å lese, få oversikt og finne knapper. Dette skyldes mest sannsynlig at kontrastene er for dårlig, og hver side fremstår som uoversiktlig. Det er viktig at brukeren raskt får øye på viktig funksjonalitet og viktig informasjon, spesielt dersom de har nedsatt syn. Derfor burde det jobbes for å øke lesbarheten til webapplikasjonen.
 
 ### [Back](Home)
