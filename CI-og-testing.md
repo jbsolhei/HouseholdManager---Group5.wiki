@@ -7,7 +7,9 @@ For å kjøre tester med kildekoden kan man bruke [Maven.](https://maven.apache.
 `mvn test`
 
 # Travis
-Vårt prosjekt benytter Travis for kontinuerlig integrasjon. Travis sørger for å kjøre tester og at alt kompilerer før en branch på GitHub merges til master. På denne måten har vi en ekstra sjekk, og vi kan raskt finne og fikse problemer før de havner i master. **Mer her pls.**
+Vårt prosjekt benytter Travis for kontinuerlig integrasjon. Travis sørger for å kjøre tester og at alt kompilerer før en branch på GitHub merges til master. På denne måten har vi en ekstra sjekk, og vi kan raskt finne og fikse problemer før de havner i master. Klassene vi har testet med Travis har vært DAO-klassene som henter ut og gjør endringer i databasen. **Mer her pls.**
+
+Brukergrensesnittet har blitt testet av alle medlemmene av teamet etterhvert som de lages. Testingen har bestått av at rest-kallene blir utført ved trykk på ulike knapper og at gal input eller feil i systemet gir tilbakemelding til bruker. Vi har testet med verst mulig input som f.eks ingen input, gal input, misbruk av jQuery og SQL-script. Selve utseendet av brukergrensesnittet har vi testet ved å kjøre brukertester med tilfeldige studenter i tillegg til flere gjennomkjøringer med produkteier på både pc og mobil.
 
 Linker til Travis av våre branches:<br>
 
