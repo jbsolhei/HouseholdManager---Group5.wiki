@@ -1,4 +1,4 @@
-### Use case 1
+### User story 1
 Som bruker<br>
 Ønsker jeg å registrere en bruker<br>
 Slik at jeg kan får tilgang til Household Manager<br>
@@ -14,7 +14,7 @@ Slik at jeg kan får tilgang til Household Manager<br>
 * Input skal være sikret mot tomt innhold og misbruk av JavaScript-input og SQL-injections.
 
 
-### Use case 2
+### User story 2
 Som bruker<br>
 Ønsker jeg å registrere en handleliste og dele den med andre i gruppen<br>
 Slik at man kan organisere felles innkjøp<br>
@@ -25,7 +25,7 @@ Slik at man kan organisere felles innkjøp<br>
 * Arkiverte handlelister kan finnes under egen oversikt.
 * Input skal være sikret mot tomt innhold og misbruk av JavaScript-input og SQL-injections.
 
-### Use case 3
+### User story 3
 Som bruker<br>
 Ønsker jeg å legge inn varer på en handleliste<br>
 Slik at man husker hva man skal kjøpe<br>
@@ -35,7 +35,7 @@ Slik at man husker hva man skal kjøpe<br>
 * En vare kan slettes
 * Input skal være sikret mot tomt innhold og misbruk av JavaScript-input og SQL-injections.
 
-### Use case 4
+### User story 4
 Som bruker<br>
 Ønsker jeg å registere gjøremål knyttet til et tidspunkt og en ansvarlig person<br>
 Slik at oppgaver som skal gjøres i husholdningen blir gjort<br>
@@ -46,7 +46,7 @@ Slik at oppgaver som skal gjøres i husholdningen blir gjort<br>
 * Feilmelding kommer dersom noe av informasjonen mangler.
 * Input skal være sikret mot tomt innhold og misbruk av JavaScript-input og SQL-injections.
 
-### Use case 5
+### User story 5
 Som bruker<br>
 Ønsker jeg å registrere kostnader<br>
 Slik at kostnadene for felles innkjøp blir fordelt<br>
@@ -58,7 +58,7 @@ Slik at kostnadene for felles innkjøp blir fordelt<br>
 * Brukere som blir koblet til en handletur vil få varsel om dette.
 * Input skal være sikret mot tomt innhold og misbruk av JavaScript-input og SQL-injections.
 
-### Use case 6
+### User story 6
 Som bruker<br>
 Ønsker jeg å dele informasjon<br>
 Slik at jeg kan dele viktig felles informasjon med husholdningen/gruppen<br>
@@ -67,7 +67,7 @@ Slik at jeg kan dele viktig felles informasjon med husholdningen/gruppen<br>
 * Beskjedene i husstanden vises for alle i husstanden.
 * Input skal være sikret mot tomt innhold og misbruk av JavaScript-input og SQL-injections.
 
-### Use case 7
+### User story 7
 Som bruker<br>
 Ønsker jeg å se statistikk<br>
 Slik at jeg kan følge med på husholdningens/gruppens forbruk og kostnader<br>
@@ -76,7 +76,7 @@ Slik at jeg kan følge med på husholdningens/gruppens forbruk og kostnader<br>
 * Brukere kan hukes av/på for å kun få opp noen av brukernes data. 
 * Oversikt over hvor mye penger som totalt er brukt per mnd (det siste året) i en husstand skal vises på en graf. 
 
-### Use case 8
+### User story 8
 Som bruker<br>
 Ønsker jeg å opprette husholdninger/grupper<br>
 Slik at jeg kan administrere brukertilganger til husholdningen/gruppen<br>
@@ -87,7 +87,7 @@ Slik at jeg kan administrere brukertilganger til husholdningen/gruppen<br>
 * Brukerne som legges til i en husholdning vil motta en e-post med en link de må trykke på for å godkjenne invitasjonen. Brukere legges ikke til i husholdningen før denne linken er trykket på. 
 * Brukeren som oppretter husholdningen blir automatisk administrator for denne husholdningen.
 
-### Use case 9
+### User story 9
 Som administrator<br>
 Ønsker jeg å kunne fjerne brukere fra husholdning og gjøre andre til administrator<br>
 Slik at husholdningen har en person med overordnet makt<br>
@@ -96,7 +96,7 @@ Slik at husholdningen har en person med overordnet makt<br>
 * En administrator må gi andre tittel som administrator før den kan forlate husholdningen.
 * Dersom man er alene i en husholdning kan man forlate husholdningen, husholdningen vil da bli slettet. Advarsel om dette gis. 
 
-### Use case 9
+### User story 10
 Som bruker<br>
 Ønsker jeg å endre brukerinformasjonen min<br>
 Slik at jeg kan oppdatere passord, navn og husholdningstilhørigheten min<br>
