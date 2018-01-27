@@ -19,29 +19,29 @@ Svakest ut kom navigering, hvor testpersonene gjennomsnittlig svarer at de synte
 Testpersonene som testet mobilversjonen av webapplikasjonen hadde et gjennomsnittlig bedre helhetsinntrykk en de som testet skrivebordsversjonen, men de hadde et mye dårligere inntrykk av navigeringen på siden, hvor det gjennomsnittlig er mellom bra, og mindre bra
 
 ## Testplan
-1. Formål 
+### Formål
 Hensikten med brukertestene var å evaluere og få tilbakemeldinger fra personer som får oppleve produktet for første gang, uten noen som helst innføring eller forkunnskaper om systemet.
 Det var også ønskelig å teste systemet på personer i målgruppen til produktet, altså som bor i husholdninger med flere personer.
 Vi ønsket spesielt å få tilbakemelding på hvordan det grafiske grensesnittet oppleves for brukeren, og om det er funksjonalitet som brukeren kunne ønske seg eller savnet i systemet.
 
-2. Elementer som skal testes
+### Elementer som skal testes
 Alle user stories tilknyttet produktet skal testes, samt annen funksjonalitet som teamet har definert som viktige for en god brukeropplevele.
 
-3. Testobjekt
+### Testobjekt
 Objektet som skal testes er webbapplikasjonen Scrum Team 5's Household Manager.
 Det ble ikke testet på en spesiell versjon av webapplikasjonen, men versjonen som ble testet var tilsvarende versjonen etter sprint 1.
 Både skrivebordsversjonen og mobilversjonen av systemet ble testet
 
-4. Testpersoner
+### Testpersoner
 Vi ønsker primært å teste på studenter, fordi det er enkelt og fordi studenter ofte bor i bofellesskap med flere personer, og passer derfor godt inn i målgruppen for systemet
 
-5. Lokasjon
+### Lokasjon
 Vi skal gjennomføre testene i undervisningsarealer tilknyttet AIT, fordi vi vet at det er mange studenter der og fordi det gjør det enkelt å gjennomføre testene.
 
-6. Testutstyr
+### Testutstyr
 Testteamet stiller med datamaskin og mobiltelefon for at brukerne skal få gjennomført testene. Nettleseren som skal benyttes for å teste produktet er Google Chrome, både på datamaskinen og mobiltelefonen, fordi vi tror at dette er nettleseren som er mest populær i målgruppen, og vi ønsker å skape et konsekvent uavhengig av skjermstørrelser og oppløsninger.
 
-7. Oppgaver testerne skal gjennomføre:
+### Oppgaver testerne skal gjennomføre:
 * Registrere en ny bruker
 * Registrere en ny husholdning
 * Invitere venner til husholdningen
@@ -64,10 +64,10 @@ Testteamet stiller med datamaskin og mobiltelefon for at brukerne skal få gjenn
 * Betale tilbake eller purre på ubetalt gjeld
 * Endre brukerinformasjon
 
-8. Timeplan
+### Timeplan
 Brukerene testes en og en. Det beregnes 15 minutter per bruker til å gjennomføre den praktiske testen. Brukeren har ubegrenset tid til å fylle inn skjemaer.
 
-9. Spørsmål
+### Spørsmål
 Før testen ble testpersonene bedt om å fyll ut et skjema med demografiske spørsmål:
 Alder, kjønn, deler du husstand med noen?, hvor mange?, studieretning, hvor ofte bruker du handlelister?, hvor ofte bruker du gjøremålslister?, hvor ofte legger du ut eller ber noen legge ut for deg?, hvilken nettleser foretrekker du?
 Under testen ble testpersonene bedt om å fortelle hva de så og hva de trodde det var. Testpersonene ble også oppmuntret til å komme med tilbakemeldinger underveis, om det var noe de ikke forstod, likt eller mislikte med designet.
