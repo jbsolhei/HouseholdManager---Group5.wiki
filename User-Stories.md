@@ -3,11 +3,13 @@ Som bruker<br>
 Ønsker jeg å registrere en bruker<br>
 Slik at jeg kan får tilgang til Household Manager<br>
 
-* Gyldig epost, navn og telefonnummer må skrives inn.
+* Gyldig epost, navn, telefonnummer og passord må skrives inn.
 * Passordet må være på minimum 8 tegn
 * Passordet skal krypteres med "hashing og salt"
 * Hvis epost eller telefonnummer er registrert fra før skal det vises en feilmelding.
 * Hvis bruker ikke fyller inn all informasjon (epost, telenfonnummer, navn, passord) skal det vises en feilmelding. 
+* Bilde-link kan fylles inn i profilbilde-feltet.
+* Dersom bilde-link ikke er oppgitt vil bruker få en default-profilbilde
 * Hvis bruker ikke er invitert til en husstand skal ikke bruker ha tillgang til noen av systemets funksjonaliteter før dette skjer eller bruker selv oppretter en ny husstand. 
 * Input skal være sikret mot tomt innhold og misbruk av JavaScript-input og SQL-injections.
 
@@ -79,14 +81,30 @@ Som bruker<br>
 Ønsker jeg å opprette husholdninger/grupper<br>
 Slik at jeg kan administrere brukertilganger til husholdningen/gruppen<br>
 
+* Navn på husholdningen må fylles inn, feilmelding dersom dette mangler.
+* Epost til brukerne du vil legge til i husholdningen kan skrives inn.
+* Adresse til husholdningen kan skrives inn. 
+* Brukerne som legges til i en husholdning vil motta en e-post med en link de må trykke på for å godkjenne invitasjonen. Brukere legges ikke til i husholdningen før denne linken er trykket på. 
+* Brukeren som oppretter husholdningen blir automatisk administrator for denne husholdningen.
+
 ### Use case 9
 Som administrator<br>
-Ønsker jeg å opprette brukerkontoer<br>
-Slik at jeg kan gi nye brukere tilgang til systemet<br>
+Ønsker jeg å kunne fjerne brukere fra husholdning og gjøre andre til administrator<br>
+Slik at husholdningen har en person med overordnet makt<br>
 
-### Use case 10
+* En administrator kan gjøre andre til administratorer, fjerne andre administratorer og fjerne sin egen status som administrator. 
+* En administrator må gi andre tittel som administrator før den kan forlate husholdningen.
+* Dersom man er alene i en husholdning kan man forlate husholdningen, husholdningen vil da bli slettet. Advarsel om dette gis. 
+
+### Use case 9
 Som bruker<br>
 Ønsker jeg å endre brukerinformasjonen min<br>
 Slik at jeg kan oppdatere passord, navn og husholdningstilhørigheten min<br>
+
+* Når en brukes opprettes har den kun informasjon om navn, telefonnummer, e-post, passord og eventuelt profilbilde. Når brukeren har en husstand kan den legge til kjønn, sivilstatus og bio i tillegg til å endre den nåværende informasjonen. 
+* Denne informasjonen kan når som helst endres / fjernes.
+* Dersom telefonnummer eller epost allerede er opptatt vil en feilmelding gis. 
+* Ved endring av passord må gammelt passord oppgis i tillegg til det nye passordet to ganger.
+* Dersom gammelt passord ikke stemmer eller de to nye passordene ikke er like vil feilmelding gis. 
 
 ### [<<](Krav)
