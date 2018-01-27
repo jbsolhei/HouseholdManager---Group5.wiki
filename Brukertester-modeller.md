@@ -24,8 +24,59 @@ Hensikten med brukertestene var å evaluere og få tilbakemeldinger fra personer
 Det var også ønskelig å teste systemet på personer i målgruppen til produktet, altså som bor i husholdninger med flere personer.
 Vi ønsket spesielt å få tilbakemelding på hvordan det grafiske grensesnittet oppleves for brukeren, og om det er funksjonalitet som brukeren kunne ønske seg eller savnet i systemet.
 
+2. Elementer som skal testes
+Alle user stories tilknyttet produktet skal testes, samt annen funksjonalitet som teamet har definert som viktige for en god brukeropplevele.
+
+3. Testobjekt
+Objektet som skal testes er webbapplikasjonen Scrum Team 5's Household Manager.
+Det ble ikke testet på en spesiell versjon av webapplikasjonen, men versjonen som ble testet var tilsvarende versjonen etter sprint 1.
+Både skrivebordsversjonen og mobilversjonen av systemet ble testet
+
+4. Testpersoner
+Vi ønsker primært å teste på studenter, fordi det er enkelt og fordi studenter ofte bor i bofellesskap med flere personer, og passer derfor godt inn i målgruppen for systemet
+
+5. Lokasjon
+Vi skal gjennomføre testene i undervisningsarealer tilknyttet AIT, fordi vi vet at det er mange studenter der og fordi det gjør det enkelt å gjennomføre testene.
+
+6. Testutstyr
+Testteamet stiller med datamaskin og mobiltelefon for at brukerne skal få gjennomført testene. Nettleseren som skal benyttes for å teste produktet er Google Chrome, både på datamaskinen og mobiltelefonen, fordi vi tror at dette er nettleseren som er mest populær i målgruppen, og vi ønsker å skape et konsekvent uavhengig av skjermstørrelser og oppløsninger.
+
+7. Oppgaver testerne skal gjennomføre:
+* Registrere en ny bruker
+* Registrere en ny husholdning
+* Invitere venner til husholdningen
+* Logge ut
+* Logge inn
+* Navigere til siden for handlelister
+* Registrere en ny handleliste
+* Dele handlelisten med noen i husholdningen
+* Legge til varer i handlelisten
+* Krysse av varer i handlelisten
+* Navigere til siden for handleturer
+* Registrer en ny handletur
+* Navigere til siden for gjøremål
+* Opprette et nytt gjøremål
+* Markere et gjøremål som ferdig
+* Navigere til siden for nyheter
+* Publisere en nyhet
+* Navigere til siden for statistikk
+* Navigere til siden for gjeld
+* Betale tilbake eller purre på ubetalt gjeld
+* Endre brukerinformasjon
+
+8. Timeplan
+Brukerene testes en og en. Det beregnes 15 minutter per bruker til å gjennomføre den praktiske testen. Brukeren har ubegrenset tid til å fylle inn skjemaer.
+
+9. Spørsmål
+* Før:
+1. Alder
+2. Kjønn
 
 ## Resultater
+# Generelt
+Totalt deltok 20 personer på testene, hvor 4 av dem testet mobilversjonen, og de resterende 16 testet skrivebordsversjonen. Det var planlagt at 5 personer til skulle teste mobilversjonen, men det var ikke nok tid.
+Det tokk omtrent 20 minutter for personen å gjennomføre brukertesten.
+
 
 ## Diskusjon
 
