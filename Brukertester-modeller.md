@@ -5,7 +5,7 @@
 - Innledning
 - Resultater
 - Diskusjon
-- Konklusjon
+- [Konklusjon](#Konklusjon)
 
 ## Sammendrag
 Tilsammen 20 personer deltok på brukertester av webapplikasjonen.
