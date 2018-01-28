@@ -189,6 +189,6 @@ De aller fleste syntes at produktet har en bra eller meget bra layout, er bra å
 
 Brukertestene har også gjort teamet oppmerksomme på en rekke implementerbare løsninger, kanskje spesielt i mobilversjonen, som ville gjort brukeropplevelsen mer intuitiv og effetiv. Mye av dette belager seg på hvor i applikasjonen forskjellig funkjsonalitet er gjort tilgjengelig, mens annet var generelle forbedringer og "utglattinger" av applikasjonen.
 
-Basert på hva teamet kunne abstrahere fra brukertestene kan det konkluderes med at (???). 
+Basert på hva teamet kunne abstrahere fra brukertestene kan det konkluderes med at produktet i all hovedsak oppleves som bra til meget bra, men at mobilversjonen kan trenge noe mer jobb.
 
 ### [Back](Home)
