@@ -3,7 +3,7 @@ Prosjektet benytter en RESTful løsning som gjør det mulig å hente og endre re
 
 I vårt system er det to hovedressurser /user og /household.
 
-[Swagger](https://swaggerhub.com/apis/HouseholdManager/house-hold_app/1.0-SNAPSHOT)
+[Swagger](https://app.swaggerhub.com/apis/HouseholdManager/house-hold_app/1.0-SNAPSHOT)
 
 OLD:
 [User-Service](User-service)<br>
