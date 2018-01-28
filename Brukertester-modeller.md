@@ -171,6 +171,8 @@ Selv om at brukertestene var godt fordelt utover et representativt utsnitt av m�
 Det ble i alt kun gjennomført 20 brukertester av systemet. Mangel på større datagrunnlag gjør det vanskelig å skille mellom hva som er enkeltpersoners mening og hva som konsensus i det store flertall.
 Produktet har heller ikke blitt testet på personer med varierende datamaskinferdigheter og funksjonsnedsettelser, og det er derfor vanskelig å si hvor godt produktet er universielt utformet, og hvilke endringer som eventuelt må til for å få produktet universielt utformet.
 
+Ut i fra diskusjonen om testdatagrunnlaget, kan vi konludere med at brukertester i dette prosjektet var et nyttig hjelpemiddel for å rette teamets oppmerksomhet mot potensielle hinder for en god brukeropplevelse, men at det i profesjonell sammenheng burde ha vært utført i mye mer omfattende grad.
+
 ## Konklusjon
 Testpersonene som deltokk i brukertestene passet godt til målgruppen til produktet. Dette gjør at tilbakemeldingene vi har fått reflekterer godt tilbakemeldingene fra den aktuelle målgruppen. 
 
