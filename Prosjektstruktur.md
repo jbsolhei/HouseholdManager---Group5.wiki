@@ -32,6 +32,6 @@ Bootstrap Confirmation|Design|Plugin for confirmation-popups til Bootstrap
 Chart.js|Graf|Javascript graf for statistikk
 he.js|Javascript|String HTML encoding/decoding
 
-![Structure](https://drive.google.com/file/d/1d2oLPKfkuxL5W30YP_6UMkBeRdbEXymH)
+![Structure](https://imgur.com/IjQ2QRL)
 
 ### [<<](System)
