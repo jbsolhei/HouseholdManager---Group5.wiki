@@ -1,3 +1,3 @@
-![Arkitektur](https://lh5.googleusercontent.com/xcDUS_22yY4VxsSnvnp0EpPHRcYzrEBpcyCQtcgXoOgtAcbCHh52A0Ptx9RWXEEf4MdSHF9fKhqlv_pc7Wyh=w1920-h949-rw)
+![](https://lh6.googleusercontent.com/wsGlBGyFoS4M2MibJ6z8ntR3h25hh4O31xrImFgfu6nvkFNIopR22FppfAVz_ruR5s2mUrTXlO10dvJz-hBe=w1280-h726-rw)
 
 ### [<<](System)
