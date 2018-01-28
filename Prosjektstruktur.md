@@ -12,6 +12,7 @@ c3p0|Database|Connection pooling
 Javax.Mail|Mail|Sender mail fra server
 Google|Mail|Kobling mot Gmail
 OAuth|Mail|Autentisering for Gmail
+Javadoc|Dokumentasjon|Genererer nettside for dokumentasjon
 
 #### Testing
 API|Bruksområde|Beskrivelse
