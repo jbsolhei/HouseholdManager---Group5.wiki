@@ -1,7 +1,2 @@
-[Link til domenemodell](https://www.draw.io/?state=%7B%22ids%22:%5B%221HLGzrUcHyREiJdXb01BDZ086SkAyZkE9%22%5D,%22action%22:%22open%22,%22userId%22:%22103805510448560186728%22%7D#G1HLGzrUcHyREiJdXb01BDZ086SkAyZkE9)
-
-![Domenemodell](https://github.com/StamosUltra/HouseholdManager---Group5/blob/master/docs/Domenemodell.png)
-
-![](https://lh6.googleusercontent.com/j08rzeQQ4f-CjeRYeG3ZUpv0ZnBBO0SFiDHGhllTr1CK5IWDRFQys5V1PWhAW8LP-8Bjdpz7Ego9ooPpsnV9=w1280-h726)
-
+[![Domenemodell](https://github.com/StamosUltra/HouseholdManager---Group5/blob/master/docs/Domenemodell.png)](https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=Domenemodell#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1HLGzrUcHyREiJdXb01BDZ086SkAyZkE9%26export%3Ddownload)
 ### [<<](Krav)
