@@ -1,11 +1,11 @@
 # Rapport: Brukertester av Scrum team 5's Household Manager
 
 ## Innholdsfortegnesle
-- [Sammendrag](#Sammendrag)
+- [Sammendrag](#sammendrag)
 - Innledning
 - Resultater
 - Diskusjon
-- [Konklusjon](#Konklusjon)
+- [Konklusjon](#konklusjon)
 
 ## Sammendrag
 Tilsammen 20 personer deltok på brukertester av webapplikasjonen.
