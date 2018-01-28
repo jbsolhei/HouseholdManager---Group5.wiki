@@ -147,18 +147,6 @@ Ingen personer syntes at det var dårlig å navigere produktet.
 * En av testerne ble forvirret over fargene på fanene i gjøremålssiden og 
 * En av testerne ønsket å kunne endre språk på webapplikasjonen.
 
-## Diskusjon
-Brukertestene ble gjennomført på personer i den aktuelle målgruppen, og brukertestene tilbyr også en akseptabel variasjon.
-Av personene som deltokk på brukertester så var 95% av personene innen målgruppen for produktet.
-Det var også en aldersforskjell på 12 år mellom eldste og yngste testperson, og både menn og kvinner var representert, som gir en akseptabel variasjon av testpersoner.
-
-Brukertestene viser også at det var riktig avgjørelse å optimalisere produktet for nettleseren Google Chrome.
-Brukertestene våre viser også at en overveldende majoriteten av brukerne foretrekker nettleseren Google Chrome, og det var derfor riktig å optimalisere produktet for Google Chrome. 
-
-Selv om at brukertestene var godt fordelt utover et representativt utsnitt av målgruppen, kunne de vært mer omfattende og varierte for å gi bedre resultat.
-Det ble i alt kun gjennomført 20 brukertester av systemet. Mangel på større datagrunnlag gjør det vanskelig å skille mellom hva som er enkeltpersoners mening og hva som konsensus i det store flertall.
-Produktet har heller ikke blitt testet på personer med varierende datamaskinferdigheter og funksjonsnedsettelser, og det er derfor vanskelig å si hvor godt produktet er universielt utformet, og hvilke endringer som eventuelt må til for å få produktet universielt utformet.
-
 Resultatene viser at mange av brukerne hadde problemer med å utføre enkelte av oppgavene de ble bedt om å utføre. Spesielt var det to oppgaver som var spesielt utfordrende å gjennomføre: Invitere venner til husholdningen, og legge til varer i en handleliste.
 
 Å invitere venner til husholdningen var vanskelig fordi brukerne ikke fant siden for oversikt over husholdninger, eller at de forventet at funksjonaliteten var tilgjengelig andre steder.
@@ -170,6 +158,18 @@ Det er tydelig at det ikke var vanskelig for brukeren å sende invitasjoner fra 
 Testpersonene ble bedt om å legge til 3 varer i en handleliste etter å ha opprettet en handleliste. For å legge til en vare i en handleliste, så må brukeren skrive inn navnet på varen og trykke på "Add item"-knappen. Svært mange brukere hadde problemer med å legge til første vare. Da testpersonen ble spurt om hvorfor de hadde problemer med å legge til den første varen, så svarte de som regel med at de ikke så knappen, og at de trodde det var en merkelapp.
 Observasjoner av brukerne mens de forsøkte å løse oppgaven viser at brukerne som regel prøvede å legge til en bruker ved trykke på enter-knappen, og forsøkte deretter å lete etter en knapp på høyre side eller under input-feltet.
 Det er tydelig at knappen for å legge til en vare er for vanskelig å se, og plassert på en slik måte at det ikke ser ut som en knapp i det hele tatt.
+
+## Diskusjon
+Brukertestene ble gjennomført på personer i den aktuelle målgruppen, og brukertestene tilbyr også en akseptabel variasjon.
+Av personene som deltokk på brukertester så var 95% av personene innen målgruppen for produktet.
+Det var også en aldersforskjell på 12 år mellom eldste og yngste testperson, og både menn og kvinner var representert, som gir en akseptabel variasjon av testpersoner.
+
+Brukertestene viser også at det var riktig avgjørelse å optimalisere produktet for nettleseren Google Chrome.
+Brukertestene våre viser også at en overveldende majoriteten av brukerne foretrekker nettleseren Google Chrome, og det var derfor riktig å optimalisere produktet for Google Chrome. 
+
+Selv om at brukertestene var godt fordelt utover et representativt utsnitt av målgruppen, kunne de vært mer omfattende og varierte for å gi bedre resultat.
+Det ble i alt kun gjennomført 20 brukertester av systemet. Mangel på større datagrunnlag gjør det vanskelig å skille mellom hva som er enkeltpersoners mening og hva som konsensus i det store flertall.
+Produktet har heller ikke blitt testet på personer med varierende datamaskinferdigheter og funksjonsnedsettelser, og det er derfor vanskelig å si hvor godt produktet er universielt utformet, og hvilke endringer som eventuelt må til for å få produktet universielt utformet.
 
 ## Konklusjon
 Testpersonene som deltokk i brukertestene passet godt til målgruppen til produktet. Dette gjør at tilbakemeldingene vi har fått reflekterer godt tilbakemeldingene fra den aktuelle målgruppen. 
