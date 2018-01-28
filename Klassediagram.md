@@ -1,4 +1,4 @@
-[Link til klassediagram](https://www.draw.io/?state=%7B%22ids%22:%5B%221cxY6l_y9-xPHlEmQizNkqAp_7CiXyo-S%22%5D,%22action%22:%22open%22,%22userId%22:%22103805510448560186728%22%7D#G1cxY6l_y9-xPHlEmQizNkqAp_7CiXyo-S)
+[Link til klassediagram](https://drive.google.com/file/d/1cxY6l_y9-xPHlEmQizNkqAp_7CiXyo-S/view?usp=sharing)
 
 ![](https://lh5.googleusercontent.com/dAXOF3LoHtVCYGQwlnBCytMfXfa3yhfn6FjBVwo47EkgAraqthTYF_aI6wl-Uth0EI8I7NKBOFpuXdu72Y_w=w1280-h726)
 
