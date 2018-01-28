@@ -1,5 +1,7 @@
 [Link til klassediagram](https://drive.google.com/file/d/1cxY6l_y9-xPHlEmQizNkqAp_7CiXyo-S/view?usp=sharing)
 
+![Class Diagram](https://github.com/StamosUltra/HouseholdManager---Group5/blob/master/docs/Class%20Diagram.png)
+
 ![](https://lh5.googleusercontent.com/dAXOF3LoHtVCYGQwlnBCytMfXfa3yhfn6FjBVwo47EkgAraqthTYF_aI6wl-Uth0EI8I7NKBOFpuXdu72Y_w=w1280-h726)
 
 ***I tillegg til klassene i klassediagrammet har vi DAO-klasser for alle klassene som tar seg av alle database-kall som har med den gitte klassen å gjøre. Disse holder ikke noen objekter men inneholder kun funksjoner.***
