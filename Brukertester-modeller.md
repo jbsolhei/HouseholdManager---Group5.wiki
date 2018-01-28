@@ -161,10 +161,6 @@ Det er tydelig at knappen for å legge til en vare er for vanskelig å se, og pl
 
 Det er mange forstyrrende elementer i mobilversjonen, som at hamburgermenyen ikke forsvinner, vansker med å scrolle forbi paneler med scroll-bar i seg og mangel av redirecting til actuelle input-felt som må implementeres for å gi brukeren en god opplevelse av produktet på mobil.
 
-Det er mange som syntes det var vanskelig og brukte lang til på å invitere andre til husholdningen sin. Det burde derfor være en snarvei fra topp-menyen for å invitere noen til husholdingen, fordi det er der mange brukere forventet denne funksjonalitet. Knappen for å se husholdningsoversikten burde også plasseres lengre nede i hamburgermenyen, da dette var der hvor flere av brukerne forventet at knappen skulle være.
-
-Det var flere av testpersonene som syntes det var utfordrende å legge til varer i en handleliste. Det burde derfor være mulig å legge til en vare ved å bruke enter-knappen, og "Add-Item"-knappen burde plasseres til høyre for input-feltet, og må være utformet mer som en knapp.
-
 Det var også svært uhensiktsmessig å se statistikk på mobilversjonen, da den fremstod som svært rotete, og den burde derfor vurderes å gjøre det utilgjengelig for mobilbrukere å se statistikk.
 
 Det var svært mange som savnet å kunne bruke Enter-knappen for å utføre funksjonalitet. Dette er noe som burde implementeres for å gi en god brukeropplevelse.
@@ -193,6 +189,6 @@ De aller fleste syntes at produktet har en bra eller meget bra layout, er bra å
 
 Brukertestene har også gjort teamet oppmerksomme på en rekke implementerbare løsninger, kanskje spesielt i mobilversjonen, som ville gjort brukeropplevelsen mer intuitiv og effetiv. Mye av dette belager seg på hvor i applikasjonen forskjellig funkjsonalitet er gjort tilgjengelig, mens annet var generelle forbedringer og "utglattinger" av applikasjonen.
 
-
+Basert på hva teamet kunne abstrahere fra brukertestene kan det konkluderes med at (???). 
 
 ### [Back](Home)
