@@ -161,7 +161,8 @@ Det var hadde også vært fint å testet systemet på personer med varierende da
 
 Det hadde også vært lurt å teste produktet i flere forskjellige nettlesere, for å forsikre seg om at nettsiden ser lik ut i alle nettlesere.
 
-Det var i grunn få 
+Mye funksjonaliteten som brukerne etterspør er "quality-of-life", og kommer til å drøftes her, utover at de burde legges ved.
+Det som det skal drøftes rundt er 
 
 ## Konklusjon
 De aller fleste syntes at produktet har et bra eller meget bra layout, er bra å navigere i og at de sitter igjen med at bra eller meget bra helhetsinntrykk.
