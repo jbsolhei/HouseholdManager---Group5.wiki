@@ -162,23 +162,27 @@ Produktet har heller ikke blitt testet på personer med varierende datamaskinfer
 Resultatene viser at mange av brukerne hadde problemer med å utføre enkelte av oppgavene de ble bedt om å utføre. Spesielt var det to oppgaver som var spesielt utfordrende å gjennomføre: Invitere venner til husholdningen, og legge til varer i en hendleliste.
 
 Å invitere venner til husholdningen var vanskelig fordi brukerne ikke fant siden for oversikt over husholdninger, eller at de forventet at funksjonaliteten var tilgjengelig andre steder.
-For å invitere noen nye til en husholdningen, så må man først finne siden for oversikt over husholdningen. Når men er det, så er det mulig å invitere noen. Under testingen ble brukerne som hadde vansker med å invitere venner til husholdningen spurt om hvorfor de syntes det var vanskelig, og om det var noe som burde være annerledes, eller kunne gjøre det enklere å invitere venner. Noen brukere svarte at de forventet å kunne legge til en bruker samme sted som det var mulig å opprette en ny husholdning, mens andre svarte at de trodde at de måtte finne siden for oversikten for denne husholdningen, men hadde vansker med å finne denne siden. Observasjoner av brukeren mens de prøvde å løse oppgaven viser at brukerne først lette i topp-menyen, og at nesten alle trykket på dropdown'en for å bytte eller opprette en ny husholdning. Da brukeren ikke fant funksjonaliteten i topp-menyen, så åpnet de fleste hamburgermenyen og begynte å lete etter siden for husholdningsoversikten. Mange av brukerne forventet at linken til siden skulle ligge i den nedre delen av menyen, og 
+Testpersonene ble under brukertestene bedt om å invitere en venn til husholdningen sin. Da brukerne fikk oppgaven stod de på dashbordet. For å invitere noen nye til en husholdningen fra dashbordet, så må man først finne siden for oversikt over husholdningen. Når men er det, så er det mulig å sende invitasjoner. Under testingen ble brukerne som hadde vansker med å invitere venner til husholdningen spurt om hvorfor de syntes det var vanskelig, og om det var noe som burde være annerledes, eller kunne gjøre det enklere å invitere venner. Noen brukere svarte at de forventet å kunne legge til en bruker samme sted som det var mulig å opprette en ny husholdning, mens andre svarte at de trodde at de måtte finne siden for oversikten for denne husholdningen, men hadde vansker med å finne denne siden. 
+Observasjoner av brukeren mens de prøvde å løse oppgaven viser at brukerne først lette i topp-menyen, og at nesten alle trykket på dropdown'en for å bytte eller opprette en ny husholdning. Da brukeren ikke fant funksjonaliteten i topp-menyen, så åpnet de fleste hamburgermenyen og begynte å lete etter siden for husholdningsoversikten. Mange av brukerne forventet at linken til siden skulle ligge i den nedre delen av menyen, og fant ikke siden på første forsøk. Med en gang brukerene klarte å navigere til siden for oversikt over husholdningen, så klarte de å invitere en venn.
+Det er tydelig at det ikke var vanskelig for brukeren å sende invitasjoner fra husholdningsoversikten, men at problemet var at brukerne forventet at funksjonaliteten var tilgjengelig fra topp-menyen, og at det var utfordrende å finne siden for oversikten over husholdningen.
 
-Mye funksjonaliteten som brukerne etterspør er "quality-of-life", og kommer til å drøftes her, utover at de burde legges ved.
-Det som det skal drøftes rundt er 
+Å legge til varer i handlelisten var utfordrende fordi brukerne ikke fant knappen for å legge til en vare.
+Testpersonene ble bedt om å legge til 3 varer i en handleliste etter å ha opprettet en handleliste. For å legge til en vare i en handleliste, så må brukeren skrive inn navnet på varen og trykke på "Add item"-knappen. Svært mange brukere hadde problemer med å legge til første vare. Da testpersonen ble spurt om hvorfor de hadde problemer med å legge til den første varen, så svarte de som regel med at de ikke så knappen, og at de trodde det var en merkelapp.
+Observasjoner av brukerne mens de forsøkte å løse oppgaven viser at brukerne som regel prøvede å legge til en bruker ved trykke på enter-knappen, og forsøkte deretter å lete etter en knapp på høyre side eller under input-feltet.
+Det er tydelig at knappen for å legge til en vare er for vanskelig å se, og plassert på en slik måte at det ikke ser ut som en knapp i det hele tatt.
 
 ## Konklusjon
-Dette gjør at tilbakemeldingene vi har fått reflekterer godt tilbakemeldingene fra den aktuelle målgruppen. 
+Testpersonene som deltokk i brukertestene passet godt til målgruppen til produktet. Dette gjør at tilbakemeldingene vi har fått reflekterer godt tilbakemeldingene fra den aktuelle målgruppen. 
 
 De aller fleste syntes at produktet har et bra eller meget bra layout, er bra å navigere i og at de sitter igjen med at bra eller meget bra helhetsinntrykk.
 
-Deltakeren av brukertestene har stort sett vært i den aktuelle målgruppen.
-
-Det skulle gjerne ha vært gjennomført flere tester, spesielt med personer som ikke er så datakyndige for å avdekke funksjonalitet som kanskje ikke er så åpenbare.
+Det skulle gjerne ha vært gjennomført flere tester, spesielt med personer som ikke er så datakyndige for å kunne forbedre den univerielle utformingen av produktet.
 
 Det er mange forstyrrende elementer i mobilversjonen, som at hamburgermenyen ikke forsvinner, vansker med å scrolle forbi paneler med scroll-bar i seg og mangel av redirecting til actuelle input-felt som må implementeres for å gi brukeren en god opplevelse av produktet på mobil.
 
-Det er mange som syntes det var vanskelig og brukte lang til på å invitere andre til husholdningen sin. Observasjoner tyder på at mange brukerne forventet at det fantes en snarvei fra dashbordet for å gjøre dette, og det burde derfor legges en snarvei der.
+Det er mange som syntes det var vanskelig og brukte lang til på å invitere andre til husholdningen sin. Det burde derfor være en snarvei fra topp-menyen for å invitere noen til husholdingen, fordi det er der mange brukere forventet denne funksjonalitet. Knappen for å se husholdningsoversikten burde også plasseres lengre nede i hamburgermenyen, da dette var der hvor flere av brukerne forventet at knappen skulle være.
+
+Det var flere av testpersonene som syntes det var utfordrende å legge til varer i en handleliste. Det burde derfor være mulig å legge til en vare ved å bruke enter-knappen, og "Add-Item"-knappen burde plasseres til høyre for input-feltet, og må være utformet mer som en knapp.
 
 Det var også svært uhensiktsmessig å se statistikk på mobilversjonen, da den fremstod som svært rotete, og den burde derfor vurderes å gjøre det utilgjengelig for mobilbrukere å se statistikk.
 
