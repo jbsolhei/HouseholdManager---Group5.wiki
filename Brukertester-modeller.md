@@ -155,11 +155,11 @@ Det var også en aldersforskjell på 12 år mellom eldste og yngste testperson, 
 Brukertestene viser også at det var riktig avgjørelse å optimalisere produktet for nettleseren Google Chrome.
 Brukertestene våre viser også at en overveldende majoriteten av brukerne foretrekker nettleseren Google Chrome, og det var derfor riktig å optimalisere produktet for Google Chrome. 
 
-Brukertestene burde vært mer omfattende og varierte for å gi bedre resultat.
-Det ble kun gjennomført 20 brukertester av systemet. Dette gjør det vanskeligere å skille mellom hva som er enkeltpersoners mening og hva som er meningene til det store flertall.
-Produktet har heller ikke blitt testet på personer med varierende datamaskinferdigheter og funksjonsnedsettelser, og det er derfor vanskelig å si hvor godt produktet er universielt utformet, eller hvilke endringer som må til for å få produktet universielt utformet.
+Selv om at brukertestene var godt fordelt utover et representativt utsnitt av målgruppen, kunne de vært mer omfattende og varierte for å gi bedre resultat.
+Det ble i alt kun gjennomført 20 brukertester av systemet. Mangel på større datagrunnlag gjør det vanskelig å skille mellom hva som er enkeltpersoners mening og hva som konsensus i det store flertall.
+Produktet har heller ikke blitt testet på personer med varierende datamaskinferdigheter og funksjonsnedsettelser, og det er derfor vanskelig å si hvor godt produktet er universielt utformet, og hvilke endringer som eventuelt må til for å få produktet universielt utformet.
 
-Resultatene viser at mange av brukerne hadde problemer med å utføre enkelte av oppgavene de ble bedt om å utføre. Spesielt var det to oppgaver som var spesielt utfordrende å gjennomføre: Invitere venner til husholdningen, og legge til varer i en hendleliste.
+Resultatene viser at mange av brukerne hadde problemer med å utføre enkelte av oppgavene de ble bedt om å utføre. Spesielt var det to oppgaver som var spesielt utfordrende å gjennomføre: Invitere venner til husholdningen, og legge til varer i en handleliste.
 
 Å invitere venner til husholdningen var vanskelig fordi brukerne ikke fant siden for oversikt over husholdninger, eller at de forventet at funksjonaliteten var tilgjengelig andre steder.
 Testpersonene ble under brukertestene bedt om å invitere en venn til husholdningen sin. Da brukerne fikk oppgaven stod de på dashbordet. For å invitere noen nye til en husholdningen fra dashbordet, så må man først finne siden for oversikt over husholdningen. Når men er det, så er det mulig å sende invitasjoner. Under testingen ble brukerne som hadde vansker med å invitere venner til husholdningen spurt om hvorfor de syntes det var vanskelig, og om det var noe som burde være annerledes, eller kunne gjøre det enklere å invitere venner. Noen brukere svarte at de forventet å kunne legge til en bruker samme sted som det var mulig å opprette en ny husholdning, mens andre svarte at de trodde at de måtte finne siden for oversikten for denne husholdningen, men hadde vansker med å finne denne siden. 
