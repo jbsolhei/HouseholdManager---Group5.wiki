@@ -11,12 +11,7 @@ Linker til Travis av våre branches:<br>
 
 Branch|Travis
 ---|---
-master|[![Build Status](https://travis-ci.org/StamosUltra/HouseholdManager---Group5.svg?branch=master)](https://travis-ci.org/StamosUltra/HouseholdManager---Group5)<br>
-Joakim-branch|[![Build Status](https://travis-ci.org/StamosUltra/HouseholdManager---Group5.svg?branch=Joakim-Branch)](https://travis-ci.org/StamosUltra/HouseholdManager---Group5)<br>
-CamillaBranch|[![Build Status](https://travis-ci.org/StamosUltra/HouseholdManager---Group5.svg?branch=CamillaBranch)](https://travis-ci.org/StamosUltra/HouseholdManager---Group5)<br>
-potetBranch|[![Build Status](https://travis-ci.org/StamosUltra/HouseholdManager---Group5.svg?branch=potetBranch)](https://travis-ci.org/StamosUltra/HouseholdManager---Group5)<br>
-ole_work|[![Build Status](https://travis-ci.org/StamosUltra/HouseholdManager---Group5.svg?branch=ole_work)](https://travis-ci.org/StamosUltra/HouseholdManager---Group5)<br>
-Magnus-work|[![Build Status](https://travis-ci.org/StamosUltra/HouseholdManager---Group5.svg?branch=Magnus-work)](https://travis-ci.org/StamosUltra/HouseholdManager---Group5)
+master|[![Build Status](https://travis-ci.org/StamosUltra/HouseholdManager---Group5.svg?branch=master)](https://travis-ci.org/StamosUltra/HouseholdManager---Group5)
 
 # Codecov
 Codecov ser over hvor mye av kildekoden som blir dekt av testene våre.
