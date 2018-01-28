@@ -1,6 +1,4 @@
-[_**Link til klassediagram**_](https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=Class%20Diagram.html#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1cxY6l_y9-xPHlEmQizNkqAp_7CiXyo-S%26export%3Ddownload)
-
-![Class Diagram](https://github.com/StamosUltra/HouseholdManager---Group5/blob/master/docs/Class%20Diagram.png)
+[![Class Diagram](https://github.com/StamosUltra/HouseholdManager---Group5/blob/master/docs/Class%20Diagram.png)](https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=Class%20Diagram.html#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1cxY6l_y9-xPHlEmQizNkqAp_7CiXyo-S%26export%3Ddownload)
 
 ![](https://lh5.googleusercontent.com/dAXOF3LoHtVCYGQwlnBCytMfXfa3yhfn6FjBVwo47EkgAraqthTYF_aI6wl-Uth0EI8I7NKBOFpuXdu72Y_w=w1280-h726)
 
