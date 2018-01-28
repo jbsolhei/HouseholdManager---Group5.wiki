@@ -1,3 +1,22 @@
 [Link til klassediagram](https://www.draw.io/?state=%7B%22ids%22:%5B%221cxY6l_y9-xPHlEmQizNkqAp_7CiXyo-S%22%5D,%22action%22:%22open%22,%22userId%22:%22103805510448560186728%22%7D#G1cxY6l_y9-xPHlEmQizNkqAp_7CiXyo-S)
 
+Skriver en kort beskrivelse av de viktigste klassene:
+
+### User
+Har alle attributtene en bruker har. I tillegg til en tabell med gjeld og en tabell med hva andre personen skylder brukeren og en tabell med alle husholdningene brukeren tillhører.
+
+### Household
+Har diverse informasjon i tillegg til tabeller med brukere, administratorer, handlelister, gjøremål og nyheter.
+<br><br>
+Siden en User kan være del i mange Households og en Household inneholder mange Users så er det aggregering begge veier mellom disse klassene. 
+
+### Shopping list
+Har en tabell mer users som har tillgang til den og en tabell med items.
+
+### Shopping trip
+Har en userId til brukeren som opprettet turen i tillegg til en tabell med brukere som skal være med å dele på kostnaden av handleturen i tillegg til annen informasjon.
+
+### Chore
+Har en brukerId som er ansvarlig for å utføre gjøremålet i tillegg til annen informasjon.
+
 ### [<<](System)
