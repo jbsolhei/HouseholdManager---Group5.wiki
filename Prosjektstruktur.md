@@ -32,6 +32,6 @@ Bootstrap Confirmation|Design|Plugin for confirmation-popups til Bootstrap
 Chart.js|Graf|Javascript graf for statistikk
 he.js|Javascript|String HTML encoding/decoding
 
-![Structure](https://imgur.com/IjQ2QRL)
+![Structure](https://stamosultra.github.io/HouseholdManager---Group5/project.png)
 
 ### [<<](System)
