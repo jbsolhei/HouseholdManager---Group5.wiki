@@ -159,6 +159,20 @@ Testpersonene ble bedt om å legge til 3 varer i en handleliste etter å ha oppr
 Observasjoner av brukerne mens de forsøkte å løse oppgaven viser at brukerne som regel prøvede å legge til en bruker ved trykke på enter-knappen, og forsøkte deretter å lete etter en knapp på høyre side eller under input-feltet.
 Det er tydelig at knappen for å legge til en vare er for vanskelig å se, og plassert på en slik måte at det ikke ser ut som en knapp i det hele tatt.
 
+Det er mange forstyrrende elementer i mobilversjonen, som at hamburgermenyen ikke forsvinner, vansker med å scrolle forbi paneler med scroll-bar i seg og mangel av redirecting til actuelle input-felt som må implementeres for å gi brukeren en god opplevelse av produktet på mobil.
+
+Det er mange som syntes det var vanskelig og brukte lang til på å invitere andre til husholdningen sin. Det burde derfor være en snarvei fra topp-menyen for å invitere noen til husholdingen, fordi det er der mange brukere forventet denne funksjonalitet. Knappen for å se husholdningsoversikten burde også plasseres lengre nede i hamburgermenyen, da dette var der hvor flere av brukerne forventet at knappen skulle være.
+
+Det var flere av testpersonene som syntes det var utfordrende å legge til varer i en handleliste. Det burde derfor være mulig å legge til en vare ved å bruke enter-knappen, og "Add-Item"-knappen burde plasseres til høyre for input-feltet, og må være utformet mer som en knapp.
+
+Det var også svært uhensiktsmessig å se statistikk på mobilversjonen, da den fremstod som svært rotete, og den burde derfor vurderes å gjøre det utilgjengelig for mobilbrukere å se statistikk.
+
+Det var svært mange som savnet å kunne bruke Enter-knappen for å utføre funksjonalitet. Dette er noe som burde implementeres for å gi en god brukeropplevelse.
+
+Det ble observert at noen brukere ble utålmodige når de ikke fikk tilbakemelding at systemet jobbet, og de prøvde ofte å trykke på nytt. Det burde derfor gis klar tilbakemelding til brukeren når systemet jobber.
+
+Det var også mange brukere som syntes det var vanskelig å lese, få oversikt og finne knapper. Dette skyldes mest sannsynlig at kontrastene er for dårlig, og hver side fremstår som uoversiktlig. Det er viktig at brukeren raskt får øye på viktig funksjonalitet og viktig informasjon, spesielt dersom de har nedsatt syn. Derfor burde det jobbes for å øke lesbarheten til webapplikasjonen.
+
 ## Diskusjon
 Brukertestene ble gjennomført på personer i den aktuelle målgruppen, og brukertestene tilbyr også en akseptabel variasjon.
 Av personene som deltokk på brukertester så var 95% av personene innen målgruppen for produktet.
@@ -174,24 +188,11 @@ Produktet har heller ikke blitt testet på personer med varierende datamaskinfer
 Ut i fra diskusjonen om testdatagrunnlaget, kan vi konludere med at brukertester i dette prosjektet var et nyttig hjelpemiddel for å rette teamets oppmerksomhet mot potensielle hinder for en god brukeropplevelse, men at det i profesjonell sammenheng burde ha vært utført i mye mer omfattende grad.
 
 ## Konklusjon
-Testpersonene som deltokk i brukertestene passet godt til målgruppen til produktet. Dette gjør at tilbakemeldingene vi har fått reflekterer godt tilbakemeldingene fra den aktuelle målgruppen. 
 
-De aller fleste syntes at produktet har et bra eller meget bra layout, er bra å navigere i og at de sitter igjen med at bra eller meget bra helhetsinntrykk.
+De aller fleste syntes at produktet har en bra eller meget bra layout, er bra å navigere i og at de sitter igjen med at bra eller meget bra helhetsinntrykk.
 
-Det skulle gjerne ha vært gjennomført flere tester, spesielt med personer som ikke er så datakyndige for å kunne forbedre den univerielle utformingen av produktet.
+Brukertestene har også gjort teamet oppmerksomme på en rekke implementerbare løsninger, kanskje spesielt i mobilversjonen, som ville gjort brukeropplevelsen mer intuitiv og effetiv. Mye av dette belager seg på hvor i applikasjonen forskjellig funkjsonalitet er gjort tilgjengelig, mens annet var generelle forbedringer og "utglattinger" av applikasjonen.
 
-Det er mange forstyrrende elementer i mobilversjonen, som at hamburgermenyen ikke forsvinner, vansker med å scrolle forbi paneler med scroll-bar i seg og mangel av redirecting til actuelle input-felt som må implementeres for å gi brukeren en god opplevelse av produktet på mobil.
 
-Det er mange som syntes det var vanskelig og brukte lang til på å invitere andre til husholdningen sin. Det burde derfor være en snarvei fra topp-menyen for å invitere noen til husholdingen, fordi det er der mange brukere forventet denne funksjonalitet. Knappen for å se husholdningsoversikten burde også plasseres lengre nede i hamburgermenyen, da dette var der hvor flere av brukerne forventet at knappen skulle være.
-
-Det var flere av testpersonene som syntes det var utfordrende å legge til varer i en handleliste. Det burde derfor være mulig å legge til en vare ved å bruke enter-knappen, og "Add-Item"-knappen burde plasseres til høyre for input-feltet, og må være utformet mer som en knapp.
-
-Det var også svært uhensiktsmessig å se statistikk på mobilversjonen, da den fremstod som svært rotete, og den burde derfor vurderes å gjøre det utilgjengelig for mobilbrukere å se statistikk.
-
-Det var svært mange som savnet å kunne bruke Enter-knappen for å utføre funksjonalitet. Dette er noe som burde implementeres for å gi en god brukeropplevelse.
-
-Det ble observert at noen brukere ble utålmodige når de ikke fikk tilbakemelding at systemet jobbet, og de prøvde ofte å trykke på nytt. Det burde derfor gis klar tilbakemelding til brukeren når systemet jobber.
-
-Det var også mange brukere som syntes det var vanskelig å lese, få oversikt og finne knapper. Dette skyldes mest sannsynlig at kontrastene er for dårlig, og hver side fremstår som uoversiktlig. Det er viktig at brukeren raskt får øye på viktig funksjonalitet og viktig informasjon, spesielt dersom de har nedsatt syn. Derfor burde det jobbes for å øke lesbarheten til webapplikasjonen.
 
 ### [Back](Home)
