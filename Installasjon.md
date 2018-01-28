@@ -1,7 +1,7 @@
 # Ferdig pakke
-### [Downlaod 1.0-SNAPSHOT](https://drive.google.com/open?id=1u59ADekDUWtaX8oXB11-QG28w0FUwohm)
+### [Downlaod HHManager 1.0.zip](https://github.com/StamosUltra/HouseholdManager---Group5/releases/download/1.0/HHManager_1.0.zip)
 
-For å kjøre, pakk ut filene i en mappe og start run.bat.<br>
+For å kjøre, pakk ut alle filene i en mappe og trykk på Start.bat.<br>
 Deretter gå til http://localhost:8080/ på din nettleser.
 
 # Manuel installering
