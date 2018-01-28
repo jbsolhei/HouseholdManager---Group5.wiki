@@ -4,7 +4,7 @@
 For å kjøre, pakk ut filene i en mappe og start run.bat.<br>
 Deretter gå til http://localhost:8080/ på din nettleser.
 
-# Manuell install
+# Manuel installering
 Prosjektet bruker [Maven](https://maven.apache.org) til prosjekt styring.<br>
 For å raskt og enkelt installere og kjøre fra kildekoden installeres [Maven](https://maven.apache.org) og deretter kjøres
 
