@@ -1,7 +1,7 @@
 # Rapport: Brukertester av Scrum team 5's Household Manager
 
 ## Innholdsfortegnesle
-- Sammendrag
+- [Sammendrag](## Sammendrag)
 - Innledning
 - Resultater
 - Diskusjon
