@@ -6,12 +6,14 @@ Deretter gå til http://localhost:8080/ på din nettleser.
 
 # Manuel installering
 Prosjektet bruker [Maven](https://maven.apache.org) til prosjekt styring.<br>
-For å raskt og enkelt installere og kjøre fra kildekoden installeres [Maven](https://maven.apache.org) og deretter kjøres
-
-Hent alle dependencies, klargjør prosjektet og generer javadocs.<br>
+For å raskt og enkelt installere og kjøre fra kildekoden installeres [Maven](https://maven.apache.org)<br>
+Last ned kildekoden fra github eller [**her**](https://github.com/StamosUltra/HouseholdManager---Group5/archive/1.0.zip)<br>
+Når nedlastingen er ferdig, pakk ut filene til en mappe, naviger til filen pom.xml og åpne et terminal vindu her.<br>
+Deretter kjøres følgende kommandoer:<br>
 `mvn install`<br>
+For å hente alle dependencies, klargjøre prosjektet og generere javadocs.<br>
 
-Kjør prosjektet med tomcat serveren og host på [http://localhost:8080/hhapp](http://localhost:8080/hhapp)<br>
 `mvn tomcat:run`<br>
+For å starte prosjektet med tomcat serveren og hoste på [http://localhost:8080/hhapp](http://localhost:8080/hhapp)<br>
 
 ### [<<](System)
