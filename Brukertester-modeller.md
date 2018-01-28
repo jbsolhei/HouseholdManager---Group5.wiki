@@ -148,23 +148,28 @@ Ingen personer syntes at det var dårlig å navigere produktet.
 * En av testerne ønsket å kunne endre språk på webapplikasjonen.
 
 ## Diskusjon
+Brukertestene ble gjennomført på personer i den aktuelle målgruppen, og brukertestene tilbyr også en akseptabel variasjon.
 Av personene som deltokk på brukertester så var 95% av personene innen målgruppen for produktet.
-Dette gjør at tilbakemeldingene vi har fått reflekterer godt tilbakemeldingene fra den aktuelle målgruppen. 
-
 Det var også en aldersforskjell på 12 år mellom eldste og yngste testperson, og både menn og kvinner var representert, som gir en akseptabel variasjon av testpersoner.
 
-Brukertestene våre viser også at majoriteten av brukerne bruker nettleseren Google Chrome, som bekrefter mistanken til gruppen vår om at majoriteten kommer til å oppleve produktet i Chrome.
+Brukertestene viser også at det var riktig avgjørelse å optimalisere produktet for nettleseren Google Chrome.
+Brukertestene våre viser også at en overveldende majoriteten av brukerne foretrekker nettleseren Google Chrome, og det var derfor riktig å optimalisere produktet for Google Chrome. 
 
-En svakhet av testene er mengden, det skulle gjerne vært flere som testet systemet vårt, for å luke ut hva som er enkeltpersoners mening og hva som er meningene til det store flertall.
+Brukertestene burde vært mer omfattende og varierte for å gi bedre resultat.
+Det ble kun gjennomført 20 brukertester av systemet. Dette gjør det vanskeligere å skille mellom hva som er enkeltpersoners mening og hva som er meningene til det store flertall.
+Produktet har heller ikke blitt testet på personer med varierende datamaskinferdigheter og funksjonsnedsettelser, og det er derfor vanskelig å si hvor godt produktet er universielt utformet, eller hvilke endringer som må til for å få produktet universielt utformet.
 
-Det var hadde også vært fint å testet systemet på personer med varierende datamaskinferdigheter og funksjonsnedsettelser, for å avdekke hvor universielt utformet produktet vårt er.
+Resultatene viser at mange av brukerne hadde problemer med å utføre enkelte av oppgavene de ble bedt om å utføre. Spesielt var det to oppgaver som var spesielt utfordrende å gjennomføre: Invitere venner til husholdningen, og legge til varer i en hendleliste.
 
-Det hadde også vært lurt å teste produktet i flere forskjellige nettlesere, for å forsikre seg om at nettsiden ser lik ut i alle nettlesere.
+Å invitere venner til husholdningen var vanskelig fordi brukerne ikke fant siden for oversikt over husholdninger, eller at de forventet at funksjonaliteten var tilgjengelig andre steder.
+For å invitere noen nye til en husholdningen, så må man først finne siden for oversikt over husholdningen. Når men er det, så er det mulig å invitere noen. Under testingen ble brukerne som hadde vansker med å invitere venner til husholdningen spurt om hvorfor de syntes det var vanskelig, og om det var noe som burde være annerledes, eller kunne gjøre det enklere å invitere venner. Noen brukere svarte at de forventet å kunne legge til en bruker samme sted som det var mulig å opprette en ny husholdning, mens andre svarte at de trodde at de måtte finne siden for oversikten for denne husholdningen, men hadde vansker med å finne denne siden. Observasjoner av brukeren mens de prøvde å løse oppgaven viser at brukerne først lette i topp-menyen, og at nesten alle trykket på dropdown'en for å bytte eller opprette en ny husholdning. Da brukeren ikke fant funksjonaliteten i topp-menyen, så åpnet de fleste hamburgermenyen og begynte å lete etter siden for husholdningsoversikten. Mange av brukerne forventet at linken til siden skulle ligge i den nedre delen av menyen, og 
 
 Mye funksjonaliteten som brukerne etterspør er "quality-of-life", og kommer til å drøftes her, utover at de burde legges ved.
 Det som det skal drøftes rundt er 
 
 ## Konklusjon
+Dette gjør at tilbakemeldingene vi har fått reflekterer godt tilbakemeldingene fra den aktuelle målgruppen. 
+
 De aller fleste syntes at produktet har et bra eller meget bra layout, er bra å navigere i og at de sitter igjen med at bra eller meget bra helhetsinntrykk.
 
 Deltakeren av brukertestene har stort sett vært i den aktuelle målgruppen.
