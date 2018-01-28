@@ -2,7 +2,7 @@
 
 ## Innholdsfortegnesle
 * [Sammendrag](#sammendrag)
-* [Innledning](#innledning)
+* [Testplan](#testplan)
 * [Resultater](#resultater)
 * [Diskusjon](#diskusjon)
 * [Konklusjon](#konklusjon)
