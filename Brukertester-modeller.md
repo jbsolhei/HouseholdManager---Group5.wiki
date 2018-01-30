@@ -191,4 +191,7 @@ Brukertestene har også gjort teamet oppmerksomme på en rekke implementerbare l
 
 Basert på hva teamet kunne abstrahere fra brukertestene kan det konkluderes med at produktet i all hovedsak oppleves som bra til meget bra, men at mobilversjonen kan trenge noe mer jobb.
 
+
+## [/vedlegg/28.01.201813-35-58.zip](Vedlegg)
+
 ### [Back](Home)
